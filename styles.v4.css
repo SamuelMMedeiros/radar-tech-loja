@@ -205,3 +205,46 @@ details p{color:var(--rt-muted);padding:0 0 18px;font-size:.96rem}
 .card .acoes-card{grid-template-columns:1fr 1fr}
 .card .acoes-card .btn{min-height:52px;display:inline-flex;align-items:center;justify-content:center;text-align:center;padding:12px 10px}
 @media(max-width:420px){.card .acoes-card{grid-template-columns:1fr}.grade{gap:20px}}
+
+/* v4 — respiro interno (print Samuel 27/12: "tá tudo colado") */
+.wrap{padding:0 28px}
+.hero{padding:34px 0 14px}
+.destaque .conteudo{padding:44px 40px}
+.cats{padding:40px 0 8px}
+.chips{gap:12px;padding:20px 2px 14px}
+.grade{gap:28px;padding:24px 0 18px}
+.card .corpo{padding:26px;gap:14px}
+.pegadinha{padding:14px 16px}
+.card .rodape-card{padding-top:20px}
+.secao{padding:64px 0 16px}
+.diferencial{padding:48px 44px}
+.pontos{gap:20px;margin-top:34px}
+.ponto{padding:28px}
+.passos{gap:20px;margin-top:30px}
+.passo{padding:32px}
+.faq{gap:16px;margin-top:30px}
+details{padding:6px 26px}
+details summary{min-height:60px}
+details p{padding:2px 0 24px}
+footer{margin-top:76px}
+.rodape{padding:48px 0 38px;gap:28px}
+.rodape .fim{padding:24px 0 34px}
+.modal-corpo{padding:36px 36px 38px;gap:16px}
+.faixa{padding:14px 24px}
+.topo{padding:18px 0;gap:18px}
+@media(max-width:640px){
+  .wrap{padding:0 22px}
+  .hero{padding:24px 0 10px}
+  .destaque .conteudo{padding:36px 28px 34px}
+  .cats{padding:34px 0 6px}
+  .grade{gap:24px;padding:20px 0 14px}
+  .card .corpo{padding:24px 22px 26px}
+  .secao{padding:52px 0 12px}
+  .diferencial{padding:38px 28px 40px}
+  .ponto{padding:26px 24px}
+  .passo{padding:28px 26px}
+  details{padding:6px 22px}
+  details p{padding:2px 0 22px}
+  .rodape{padding:42px 0 34px}
+  .modal-corpo{padding:30px 26px 32px}
+}
