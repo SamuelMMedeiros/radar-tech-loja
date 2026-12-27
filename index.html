@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radar Tech — achado bom eu posto, pegadinha eu aviso</title>
+<meta name="description" content="Vitrine de eletrônicos com curadoria: fones, áudio, bateria, carregadores, cabos e temáticos. Cada achado vem com a pegadinha avisada antes do clique.">
+<link rel="canonical" href="/">
+<meta name="theme-color" content="#00695C">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Radar Tech">
+<meta property="og:title" content="Radar Tech — achado bom eu posto, pegadinha eu aviso">
+<meta property="og:description" content="Eletrônicos com curadoria e o porém escrito no card: fones, áudio, bateria, carregadores e temáticos.">
+<meta property="og:image" content="img/hero-desktop.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.v3.css">
+</head>
+<body>
+<a class="skip" href="#produtos">Pular para os produtos</a>
+
+<header>
+  <div class="wrap topo">
+    <a class="marca" href="#" aria-label="Radar Tech — início">
+      <span class="logo" aria-hidden="true">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="2.2" fill="#fff" stroke="none"/><path d="M12 12 L19 5"/><path d="M15.5 5.5a9 9 0 0 1 3 3"/><path d="M18.5 2.5a13 13 0 0 1 3 3" opacity=".55"/><circle cx="12" cy="12" r="9" opacity=".45"/></svg>
+      </span>
+      <span><b>Radar <span>Tech</span></b><small>Achado bom eu posto. Pegadinha eu aviso.</small></span>
+    </a>
+    <div class="busca">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#46525C" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+      <label class="sr" for="busca">Buscar produto</label>
+      <input id="busca" type="search" placeholder="Buscar fone, bateria, carregador…" autocomplete="off">
+    </div>
+  </div>
+</header>
+
+<div class="faixa"><b>Vitrine de achados</b> — a compra é feita na Shopee, sem cadastro aqui. Preço, frete e garantia são da loja de lá.</div>
+
+<main>
+  <!-- Destaque do dia -->
+  <section class="hero wrap" aria-labelledby="titulo-destaque">
+    <div class="destaque">
+      <picture><source media="(max-width:640px)" srcset="img/hero-mobile.jpg"><img src="img/hero-desktop.jpg" alt="Fone Sonorus Harry Potter branco e dourado ao lado da bolsinha marrom de transporte" fetchpriority="high"></picture>
+      <div class="conteudo">
+        <span class="selo-dia">★ Destaque do dia</span>
+        <h1 id="titulo-destaque">O fone do <em>Harry Potter</em> que vale pelo conjunto</h1>
+        <p>Fone Sonorus iWill Bluetooth 5.3, da loja oficial Harry Potter na Shopee, marca iWill. Vem com bolsinha de transporte e acabamento dourado de colecionador — e a pegadinha a gente conta aqui embaixo, antes do clique.</p>
+        <div class="pegadinha" style="margin-top:16px;max-width:480px"><span class="bang" aria-hidden="true">!</span><span><strong>Pegadinha avisada:</strong> é item premium, e cabo/fonte de carga não estão listados no anúncio — confirme na página antes de fechar.</span></div>
+        <p class="hero-preco">R$ 169,90<small>preço de referência em 27/12/2026 · confere o preço atual na Shopee</small></p>
+        <div class="acoes">
+          <a class="btn" href="https://s.shopee.com.br/9pgzLvuwiw" target="_blank" rel="sponsored noopener" aria-label="Ver o fone Sonorus Harry Potter na Shopee (abre em nova aba)">Ver na Shopee
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </a>
+          <a class="btn secundario" href="#produtos">Ver os achados ↓</a>
+          <span class="publi"><b>#publi</b> · ganho comissão pelo link, sem custo extra pra você</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Categorias + grade -->
+  <section class="cats wrap" id="produtos" aria-labelledby="titulo-cats">
+    <h2 id="titulo-cats">Achados no radar</h2>
+    <p class="sub">Critério simples: lemos o anúncio inteiro antes de postar e escrevemos o porém no card. Achados e preços de referência conferidos em 27/12/2026.</p>
+    <div class="toolbar">
+      <div class="chips" id="chips" role="group" aria-label="Filtrar por categoria"></div>
+      <label class="ordenar">Ordenar
+        <select id="ordenar" aria-label="Ordenar produtos">
+          <option value="destaques">Destaques</option>
+          <option value="preco">Menor preço de referência</option>
+          <option value="az">Nome (A–Z)</option>
+          <option value="za">Nome (Z–A)</option>
+        </select>
+      </label>
+    </div>
+    <p class="contagem" id="contagem" aria-live="polite"></p>
+
+    <div class="grade" id="grade"><p class="carregando">Ligando o radar…</p></div>
+
+    <div class="vazio" id="vazio" role="status">
+      <div class="icone" aria-hidden="true">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#00695C" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="2.2" fill="#00695C" stroke="none"/><path d="M12 12 L19 5"/><circle cx="12" cy="12" r="9" opacity=".45"/></svg>
+      </div>
+      <h3 id="vazio-titulo">Nada no radar por aqui… ainda</h3>
+      <p id="vazio-texto">Essa categoria está chegando. Enquanto isso, dá uma olhada nos achados que já estão no ar.</p>
+    </div>
+  </section>
+
+  <!-- Diferencial -->
+  <section class="secao wrap" aria-labelledby="titulo-diferencial">
+    <div class="diferencial">
+      <h2 id="titulo-diferencial">Pegadinha avisada, sempre</h2>
+      <p class="sub">Loja de afiliado tem aos montes. O Radar Tech existe pra você clicar sabendo exatamente o que vem — e o que não vem — na caixa. Os achados do dia também saem no Instagram <a href="https://instagram.com/radartechachados" target="_blank" rel="noopener" style="color:#fff;font-weight:800">@radartechachados</a>.</p>
+      <div class="pontos">
+        <div class="ponto">
+          <div class="icone" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#00695C" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/><circle cx="12" cy="12" r="3.2"/></svg></div>
+          <h3>Guia de escolha, não empurrão</h3>
+          <p>Cada achado diz pra quem serve e onde ele tropeça. Se não for pra você, a gente fala antes — não depois da compra.</p>
+        </div>
+        <div class="ponto">
+          <div class="icone" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#00695C" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div>
+          <h3>Confere antes de fechar</h3>
+          <p>Variação certa, conector certo, o que acompanha e o que falta: o aviso vai no card, em âmbar, antes do botão.</p>
+        </div>
+        <div class="ponto">
+          <div class="icone" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#00695C" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 6.5c-.8-1.2-2.6-2-5-2-3 0-5 1.3-5 3.2 0 4.6 10 2.4 10 6.6 0 1.9-2 3.2-5 3.2-2.4 0-4.2-.8-5-2"/></svg></div>
+          <h3>Comissão sem custo extra</h3>
+          <p>Você paga o mesmo preço da loja. Quem paga nossa comissão é a plataforma — e todo link vem marcado com #publi.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Como funciona -->
+  <section class="secao wrap" aria-labelledby="titulo-como">
+    <h2 id="titulo-como">Como funciona</h2>
+    <p class="sub">Sem cadastro, sem carrinho aqui: a compra acontece na loja, com a proteção dela.</p>
+    <div class="passos">
+      <div class="passo"><div class="num" aria-hidden="true">1</div><h3>Você escolhe o achado</h3><p>Navega pelas categorias ou busca direto. Cada card mostra benefício, preço de referência e a pegadinha antes do botão.</p></div>
+      <div class="passo"><div class="num" aria-hidden="true">2</div><h3>Confere o porém</h3><p>Leia o aviso âmbar: variação, conector, o que não acompanha. É o que a maioria das lojas esconde.</p></div>
+      <div class="passo"><div class="num" aria-hidden="true">3</div><h3>Fecha na Shopee</h3><p>O botão abre o anúncio na Shopee em uma nova aba (a loja continua aberta aqui). Dá pra só olhar o preço atual, frete e prazo sem comprar nada; pagamento e garantia são da Shopee e da loja vendedora.</p></div>
+    </div>
+  </section>
+
+  <section class="secao wrap" aria-labelledby="titulo-faq">
+    <h2 id="titulo-faq">Perguntas rápidas</h2>
+    <p class="sub">O essencial antes de clicar.</p>
+    <div class="faq">
+      <details><summary>Vocês vendem os produtos aqui no site?</summary><p>Não. O Radar Tech é uma vitrine de curadoria: a compra, o pagamento, a entrega e a garantia são da loja vendedora na Shopee. Aqui você só escolhe sabendo o porém.</p></details>
+      <details><summary>O preço do card é o preço final?</summary><p>É um preço de referência, sempre com a data em que foi conferido. Preço de marketplace muda com promoção, cupom e variação escolhida — por isso o valor que vale é o da página da loja, no botão “Ver na Shopee”. Se estiver diferente, vale o de lá.</p></details>
+      <details><summary>O que é o #publi e a comissão?</summary><p>Os botões são links de afiliado: se você comprar por eles, a plataforma paga uma comissão pra gente, sem custo extra pra você. O preço é o mesmo de entrar direto na loja.</p></details>
+      <details><summary>O que é a “pegadinha avisada”?</summary><p>É o detalhe que costuma decepcionar depois da compra — variação errada, conector incompatível, item que não acompanha. A gente lê o anúncio antes e escreve o porém no card, em âmbar.</p></details>
+      <details><summary>E se der problema com o pedido?</summary><p>Você resolve direto na Shopee, com a proteção da plataforma (reembolso, devolução e garantia conforme as regras dela e da loja). Guarde o número do pedido no app.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap rodape">
+    <div>
+      <a class="marca" href="#" aria-label="Radar Tech — voltar ao topo">
+        <span class="logo" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="2.2" fill="#fff" stroke="none"/><path d="M12 12 L19 5"/><path d="M15.5 5.5a9 9 0 0 1 3 3"/><circle cx="12" cy="12" r="9" opacity=".45"/></svg></span>
+        <span><b>Radar <span>Tech</span></b><small>Achado bom eu posto. Pegadinha eu aviso.</small></span>
+      </a>
+    </div>
+    <p class="aviso"><b>Aviso de afiliado (#publi):</b> o Radar Tech é uma vitrine de curadoria. Os botões “Ver na Shopee” são links de afiliado: se você comprar por eles, ganhamos uma comissão da plataforma, <b>sem nenhum custo extra pra você</b> — o preço é o mesmo de entrar direto na loja. Não vendemos, não estocamos e não entregamos produtos: preço, frete, prazo, garantia e devolução são responsabilidade da loja vendedora na Shopee, e podem mudar a qualquer momento. As fotos são dos anúncios dos vendedores e as capacidades citadas (como mAh e autonomia) são as anunciadas por eles, salvo aviso contrário no card. Confira sempre a descrição completa do anúncio antes de fechar a compra.</p>
+  </div>
+  <div class="wrap fim">
+    <span>© 2026 Radar Tech — vitrine de achados eletrônicos</span>
+    <span>Feito pra você comprar sabendo o porém.</span>
+    <span>Instagram: <a href="https://instagram.com/radartechachados" target="_blank" rel="noopener">@radartechachados</a></span>
+  </div>
+</footer>
+
+
+<dialog id="detalhe" aria-labelledby="modal-nome">
+  <button class="fechar" id="modal-fechar" aria-label="Fechar detalhes">✕</button>
+  <div class="modal-grid">
+    <div class="modal-foto"><img id="modal-img" src="" alt=""><span class="tag-publi" style="position:absolute;top:12px;left:12px;background:rgba(18,24,28,.78);color:#fff;font-size:.72rem;font-weight:700;padding:6px 10px;border-radius:999px">#publi</span></div>
+    <div class="modal-corpo">
+      <span class="cats-tag" id="modal-cats"></span>
+      <h2 id="modal-nome"></h2>
+      <p id="modal-beneficio" style="color:var(--rt-muted)"></p>
+      <p class="pegadinha"><span class="bang" aria-hidden="true">!</span><span id="modal-pegadinha"></span></p>
+      <h3>Especificações</h3>
+      <table class="modal-specs"><tbody id="modal-specs"></tbody></table>
+      <h3>O que acompanha</h3>
+      <ul id="modal-acompanha"></ul>
+      <p class="modal-loja" id="modal-loja"></p>
+      <div id="modal-preco"></div>
+      <a class="btn" id="modal-link" href="#" target="_blank" rel="sponsored noopener">Ver na Shopee ↗</a>
+      <p class="comissao" style="font-size:.88rem;color:var(--rt-muted);text-align:center"><b style="color:var(--rt-ink)">#publi</b> · ganho comissão pelo link, sem custo extra pra você</p>
+    </div>
+  </div>
+</dialog>
+<script src="app.v3.js" defer></script>
+</body>
+</html>

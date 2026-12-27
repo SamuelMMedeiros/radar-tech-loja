@@ -1,0 +1,258 @@
+{
+ "_como_atualizar": "Copie um bloco de 'produtos' e troque os campos. precoRef é preço de referência DATADO (precoData) — nunca preço sem data; precoNota declara oferta/cupom. categorias: ids de 'categorias' (pode ter mais de uma; categoria sem produto some do menu sozinha). specs: pares [rótulo, valor], use 'não informado no anúncio' quando faltar. destaque:true = destaque do dia (atualize também o hero no index.html). Depois de editar, publique de novo.",
+ "categorias": [
+  {
+   "icone": "🎧",
+   "id": "fones",
+   "nome": "Fones"
+  },
+  {
+   "icone": "🔊",
+   "id": "audio",
+   "nome": "Áudio"
+  },
+  {
+   "icone": "🔋",
+   "id": "bateria",
+   "nome": "Bateria"
+  },
+  {
+   "icone": "⚡",
+   "id": "carregadores",
+   "nome": "Carregadores"
+  },
+  {
+   "icone": "🔌",
+   "id": "cabos",
+   "nome": "Cabos"
+  },
+  {
+   "icone": "✨",
+   "id": "tematicos",
+   "nome": "Temáticos"
+  }
+ ],
+ "produtos": [
+  {
+   "acompanha": [
+    "Par de fones Sonorus",
+    "Case de carga",
+    "Bolsinha de transporte",
+    "Borrachas de tamanhos diferentes (confirme no anúncio)"
+   ],
+   "alt": "Fone Sonorus Harry Potter branco e dourado com a bolsinha marrom ao fundo",
+   "beneficio": "Da loja oficial Harry Potter na Shopee, marca iWill: bolsinha inclusa e detalhe dourado pra fã nenhum botar defeito.",
+   "busca": "harry potter sonorus iwill colecionador tematico bluetooth presente aniversario gamer jogo sem fio",
+   "categorias": [
+    "fones",
+    "tematicos"
+   ],
+   "destaque": true,
+   "id": "fone-sonorus-hp",
+   "imagem": "img/fone-hp.jpg",
+   "link": "https://s.shopee.com.br/9pgzLvuwiw",
+   "nome": "Fone Sonorus Harry Potter iWill BT 5.3",
+   "ordem": 1,
+   "pegadinha": "É item premium — e cabo/fonte de carga não estão listados no anúncio. Confirme na página antes de fechar.",
+   "precoRef": 169.9,
+   "precoNota": "",
+   "loja": "Loja oficial Harry Potter na Shopee (marca iWill)",
+   "selo": "Bom pra presente",
+   "specsChave": "Bluetooth 5.3 · autonomia anunciada até 4,5h (13,5h com a case)",
+   "specs": [
+    [
+     "Bluetooth",
+     "5.3"
+    ],
+    [
+     "Autonomia",
+     "anunciada: até 4,5h de reprodução, 13,5h com a case"
+    ],
+    [
+     "Latência / modo game",
+     "não informado no anúncio"
+    ],
+    [
+     "Cabo/fonte de carga",
+     "não listados no anúncio"
+    ]
+   ],
+   "precoData": "27/12/2026"
+  },
+  {
+   "acompanha": [
+    "Par de fones E6S",
+    "Case de carga com visor",
+    "Borrachas extras (confirme no anúncio)"
+   ],
+   "alt": "Fone E6S preto com a case aberta mostrando o visor de carga, sobre base vermelha",
+   "beneficio": "Case com visor de carga e encaixe discreto pra treino e dia a dia, sem fio atrapalhando.",
+   "busca": "fone bluetooth intra-auricular case visor treino gamer jogo sem fio",
+   "categorias": [
+    "fones"
+   ],
+   "destaque": false,
+   "id": "fone-e6s",
+   "imagem": "img/fone-e6s.jpg",
+   "link": "https://s.shopee.com.br/1BP11wxs8O",
+   "nome": "Fone E6S Bluetooth 5.1",
+   "ordem": 2,
+   "pegadinha": "Autonomia anunciada de ~2,5h por carga — e a entrada de carga aparece desencontrada no anúncio. Confere antes.",
+   "precoRef": 57.98,
+   "precoNota": "",
+   "loja": "Loja vendedora na Shopee — confere o nome no anúncio",
+   "specsChave": "Bluetooth 5.1 · autonomia anunciada ~2,5h por carga",
+   "specs": [
+    [
+     "Bluetooth",
+     "5.1"
+    ],
+    [
+     "Autonomia",
+     "anunciada: ~2,5h por carga"
+    ],
+    [
+     "Autonomia total com a case",
+     "não informado no anúncio"
+    ],
+    [
+     "Latência / modo game",
+     "não informado no anúncio"
+    ],
+    [
+     "Microfone",
+     "não informado no anúncio"
+    ]
+   ],
+   "precoData": "27/12/2026"
+  },
+  {
+   "acompanha": [
+    "Power bank mini XQW",
+    "Cabo embutido (confirme o conector da variação escolhida)"
+   ],
+   "alt": "Power bank mini rosa com alça, carregando na tomada da parede",
+   "beneficio": "Formato cápsula que encaixa direto no celular e cabe no bolso da calça — socorro pra bateria no fim do dia.",
+   "busca": "power bank bateria externa mini capsula 10000mah iphone lightning tipo-c viagem",
+   "categorias": [
+    "bateria"
+   ],
+   "destaque": false,
+   "id": "powerbank-xqw",
+   "imagem": "img/powerbank.jpg",
+   "link": "https://s.shopee.com.br/115apeGWAr",
+   "nome": "Power bank mini 10.000mAh* XQW",
+   "ordem": 3,
+   "pegadinha": "Escolha a variação de 10.000mAh (tem a de 5.000), a fonte não acompanha e a capacidade é a anunciada, não testada por nós.",
+   "precoRef": 31.99,
+   "precoNota": "oferta relâmpago em 27/12/2026",
+   "loja": "Loja vendedora na Shopee — confere o nome no anúncio",
+   "specsChave": "10.000mAh* anunciada · formato cápsula, encaixa no celular",
+   "specs": [
+    [
+     "Capacidade",
+     "10.000mAh* anunciada pelo vendedor, não testada por nós"
+    ],
+    [
+     "Potência de saída",
+     "não informado no anúncio"
+    ],
+    [
+     "Conector",
+     "varia por modelo (Tipo-C ou Lightning) — confirme a variação antes de fechar"
+    ],
+    [
+     "Fonte pra recarregar",
+     "não acompanha"
+    ]
+   ],
+   "precoData": "27/12/2026"
+  },
+  {
+   "acompanha": [
+    "Fonte Hrebos PD 20W",
+    "Cabo USB-C × USB-C"
+   ],
+   "alt": "Fonte Hrebos PD 20W cinza com cabo USB-C ao lado da caixa do produto",
+   "beneficio": "Fonte rápida de 20W com cabo no kit: sai da caixa carregando, sem caçar cabo na gaveta.",
+   "busca": "carregador fonte turbo pd 20w cabo usb-c hrebos iphone lightning",
+   "categorias": [
+    "carregadores"
+   ],
+   "destaque": false,
+   "id": "carregador-hrebos",
+   "imagem": "img/carregador.jpg",
+   "link": "https://s.shopee.com.br/4VfT05GK8r",
+   "nome": "Kit carregador Hrebos PD 20W",
+   "ordem": 4,
+   "pegadinha": "O cabo é USB-C nas duas pontas — não serve em iPhone com entrada Lightning.",
+   "precoRef": 34.9,
+   "precoNota": "",
+   "loja": "Loja vendedora na Shopee — confere o nome no anúncio",
+   "specsChave": "PD 20W · cabo USB-C × USB-C no kit",
+   "specs": [
+    [
+     "Potência",
+     "20W (Power Delivery)"
+    ],
+    [
+     "Cabo",
+     "USB-C nas duas pontas — não serve em iPhone Lightning"
+    ],
+    [
+     "Comprimento do cabo",
+     "não informado no anúncio"
+    ]
+   ],
+   "precoData": "27/12/2026"
+  },
+  {
+   "acompanha": [
+    "Caixa de som RS-02",
+    "Cabo de carga (confirme no anúncio)"
+   ],
+   "alt": "Caixa de som RS-02 preta e redonda sobre mesa de madeira, com anéis de som ao redor",
+   "beneficio": "Mini caixa que usa a superfície como alto-falante: apoia na mesa e o som se espalha pelo ambiente.",
+   "busca": "caixa de som audio ressonancia bluetooth tws mini presente festa",
+   "categorias": [
+    "audio",
+    "tematicos"
+   ],
+   "destaque": false,
+   "id": "caixa-rs02",
+   "imagem": "img/caixa-rs02.jpg",
+   "imagemPosicao": "50% 88%",
+   "link": "https://s.shopee.com.br/70MnygK8wL",
+   "nome": "Caixa de som RS-02 por ressonância",
+   "ordem": 5,
+   "pegadinha": "Som estéreo TWS exige uma 2ª unidade, a autonomia não é declarada e a fonte não acompanha.",
+   "precoRef": 52.99,
+   "precoNota": "R$ 42,99 com cupom em 27/12/2026",
+   "loja": "Loja vendedora na Shopee — confere o nome no anúncio",
+   "specsChave": "Bluetooth 5.3 · som por ressonância na superfície",
+   "specs": [
+    [
+     "Bluetooth",
+     "5.3"
+    ],
+    [
+     "Potência",
+     "não informado no anúncio"
+    ],
+    [
+     "Autonomia",
+     "não declarada no anúncio"
+    ],
+    [
+     "Estéreo TWS",
+     "só com uma 2ª unidade"
+    ],
+    [
+     "Fonte de carga",
+     "não acompanha"
+    ]
+   ],
+   "precoData": "27/12/2026"
+  }
+ ]
+}
