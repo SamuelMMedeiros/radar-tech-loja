@@ -8,7 +8,7 @@ informação factual de variação/conteúdo fica nas specs e em "o que acompanh
 ## Estrutura
 
 - `index.html` — home (destaque do dia, categorias, grade, curadoria/confiança, como funciona, FAQ, rodapé de afiliado)
-- `styles.v5.css` / `app.v5.js` — assets versionados (anti-cache). Mudou CSS/JS? Salve com o próximo número e atualize as referências no `index.html`/`404.html`.
+- `styles.v6.css` / `app.v6.js` — assets versionados (anti-cache). Mudou CSS/JS? Salve com o próximo número e atualize as referências no `index.html`/`404.html`.
 - `produtos.json` — **fonte dos produtos e categorias** (a grade, os chips com contagem, a busca, a ordenação e o modal leem daqui)
 - `img/` — fotos reais otimizadas (máx. 900px)
 - `favicon.svg`, `404.html`, `netlify.toml` (headers de cache; publish = esta pasta)
