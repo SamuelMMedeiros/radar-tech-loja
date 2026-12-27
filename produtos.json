@@ -53,7 +53,6 @@
    "link": "https://s.shopee.com.br/9pgzLvuwiw",
    "nome": "Fone Sonorus Harry Potter iWill BT 5.3",
    "ordem": 1,
-   "pegadinha": "É item premium — e cabo/fonte de carga não estão listados no anúncio. Confirme na página antes de fechar.",
    "precoRef": 169.9,
    "precoNota": "",
    "loja": "Loja oficial Harry Potter na Shopee (marca iWill)",
@@ -97,7 +96,6 @@
    "link": "https://s.shopee.com.br/1BP11wxs8O",
    "nome": "Fone E6S Bluetooth 5.1",
    "ordem": 2,
-   "pegadinha": "Autonomia anunciada de ~2,5h por carga — e a entrada de carga aparece desencontrada no anúncio. Confere antes.",
    "precoRef": 57.98,
    "precoNota": "",
    "loja": "Loja vendedora na Shopee — confere o nome no anúncio",
@@ -122,6 +120,10 @@
     [
      "Microfone",
      "não informado no anúncio"
+    ],
+    [
+     "Entrada de carga",
+     "confirme no anúncio — a descrição traz informações desencontradas"
     ]
    ],
    "precoData": "27/12/2026"
@@ -143,7 +145,6 @@
    "link": "https://s.shopee.com.br/115apeGWAr",
    "nome": "Power bank mini 10.000mAh* XQW",
    "ordem": 3,
-   "pegadinha": "Escolha a variação de 10.000mAh (tem a de 5.000), a fonte não acompanha e a capacidade é a anunciada, não testada por nós.",
    "precoRef": 31.99,
    "precoNota": "oferta relâmpago em 27/12/2026",
    "loja": "Loja vendedora na Shopee — confere o nome no anúncio",
@@ -185,7 +186,6 @@
    "link": "https://s.shopee.com.br/4VfT05GK8r",
    "nome": "Kit carregador Hrebos PD 20W",
    "ordem": 4,
-   "pegadinha": "O cabo é USB-C nas duas pontas — não serve em iPhone com entrada Lightning.",
    "precoRef": 34.9,
    "precoNota": "",
    "loja": "Loja vendedora na Shopee — confere o nome no anúncio",
@@ -225,7 +225,6 @@
    "link": "https://s.shopee.com.br/70MnygK8wL",
    "nome": "Caixa de som RS-02 por ressonância",
    "ordem": 5,
-   "pegadinha": "Som estéreo TWS exige uma 2ª unidade, a autonomia não é declarada e a fonte não acompanha.",
    "precoRef": 52.99,
    "precoNota": "R$ 42,99 com cupom em 27/12/2026",
    "loja": "Loja vendedora na Shopee — confere o nome no anúncio",

@@ -63,7 +63,6 @@
       '<h3>' + esc(p.nome) + '</h3>' +
       (p.specsChave ? '<p class="specs">' + esc(p.specsChave) + '</p>' : '') +
       '<p class="beneficio">' + esc(p.beneficio) + '</p>' +
-      '<p class="pegadinha"><span class="bang" aria-hidden="true">!</span><span><strong>Pegadinha:</strong> ' + esc(p.pegadinha) + '</span></p>' +
       '<div class="rodape-card">' + precoHTML(p) +
       '<div class="acoes-card" style="margin-top:12px">' +
       '<a class="btn" href="' + esc(p.link) + '" target="_blank" rel="sponsored noopener" aria-label="Ver ' + esc(p.nome) + ' na Shopee (abre em nova aba)">Ver na Shopee ↗</a>' +
@@ -77,7 +76,7 @@
     var termo = normalizar(busca.value.trim());
     var lista = produtos.filter(function (p) {
       var okCat = catAtual === 'todos' || p.categorias.indexOf(catAtual) > -1;
-      var texto = normalizar(p.nome + ' ' + (p.busca || '') + ' ' + p.beneficio + ' ' + p.pegadinha + ' ' + (p.acompanha || []).join(' ') + ' ' + (p.loja || '') + ' ' + p.categorias.map(nomeCat).join(' '));
+      var texto = normalizar(p.nome + ' ' + (p.busca || '') + ' ' + p.beneficio + ' ' + (p.specsChave || '') + ' ' + (p.acompanha || []).join(' ') + ' ' + (p.loja || '') + ' ' + p.categorias.map(nomeCat).join(' '));
       return okCat && (!termo || texto.indexOf(termo) > -1);
     });
     if (ordenar.value === 'preco') lista.sort(function (a, b) { return (a.precoRef || 1e9) - (b.precoRef || 1e9); });
@@ -119,7 +118,6 @@
     document.getElementById('modal-cats').textContent = p.categorias.map(nomeCat).join(' · ');
     document.getElementById('modal-nome').textContent = p.nome;
     document.getElementById('modal-beneficio').textContent = p.beneficio;
-    document.getElementById('modal-pegadinha').innerHTML = '<strong>Pegadinha avisada:</strong> ' + esc(p.pegadinha);
     document.getElementById('modal-acompanha').innerHTML =
       (p.acompanha || []).map(function (item) { return '<li>' + esc(item) + '</li>'; }).join('');
     document.getElementById('modal-specs').innerHTML =
