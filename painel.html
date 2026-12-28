@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Radar Tech — monitor da loja</title>
+<style>
+  body{font-family:system-ui,sans-serif;background:#FAF8F3;color:#123;margin:0;padding:20px}
+  main{max-width:640px;margin:0 auto}
+  h1{font-size:1.3rem} h2{font-size:1.05rem;margin-top:28px}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+  .card{background:#fff;border:1px solid #e3ded2;border-radius:12px;padding:14px;text-align:center}
+  .card b{display:block;font-size:1.6rem;color:#00695C}
+  table{width:100%;border-collapse:collapse;background:#fff;border:1px solid #e3ded2;border-radius:12px;overflow:hidden}
+  th,td{padding:9px 12px;text-align:left;border-bottom:1px solid #eee7d8;font-size:.95rem}
+  td.n,th.n{text-align:right}
+  input,button{font:inherit;padding:10px 12px;border-radius:10px;border:1px solid #c9c2ae}
+  button{background:#00695C;color:#fff;border:0;cursor:pointer}
+  #msg{color:#8a2b12;min-height:1.2em}
+  .muted{color:#667;font-size:.85rem}
+</style>
+</head>
+<body>
+<main>
+  <h1>📡 Monitor da loja Radar Tech</h1>
+  <p class="muted">Painel oculto, só pra gente. Visitante único = navegador/dispositivo
+  (limpar os dados do navegador conta de novo). Sem IP e sem dado pessoal.</p>
+
+  <form id="form">
+    <input id="chave" type="password" placeholder="Chave do painel" autocomplete="current-password" required>
+    <button type="submit">Ver números</button>
+  </form>
+  <p id="msg" role="alert"></p>
+  <section id="resultado" hidden>
+    <div class="cards">
+      <div class="card"><b id="acessos">–</b>acessos</div>
+      <div class="card"><b id="unicos">–</b>visitantes únicos</div>
+      <div class="card"><b id="cliques">–</b>cliques p/ Shopee</div>
+    </div>
+    <h2>Cliques por produto</h2>
+    <table><thead><tr><th>Produto</th><th class="n">Cliques</th></tr></thead><tbody id="por-produto"></tbody></table>
+    <p class="muted" id="origens"></p>
+    <h2>Últimos dias</h2>
+    <table><thead><tr><th>Dia</th><th class="n">Acessos</th><th class="n">Únicos</th><th class="n">Cliques</th></tr></thead><tbody id="por-dia"></tbody></table>
+    <p class="muted" id="atualizado"></p>
+  </section>
+</main>
+<script>
+(function () {
+  'use strict';
+  var form = document.getElementById('form');
+  var msg = document.getElementById('msg');
+
+  function linha(celulas) {
+    var tr = document.createElement('tr');
+    celulas.forEach(function (c, i) {
+      var td = document.createElement('td');
+      if (i > 0) td.className = 'n';
+      td.textContent = c;
+      tr.appendChild(td);
+    });
+    return tr;
+  }
+
+  async function carregar(chave) {
+    msg.textContent = '';
+    var nomes = {};
+    try {
+      var pj = await (await fetch('produtos.json')).json();
+      (pj.produtos || []).forEach(function (p) { nomes[p.id] = p.nome; });
+    } catch (e) { /* sem nomes, mostra o id */ }
+
+    var r = await fetch('/.netlify/functions/monitor', { headers: { 'x-painel-key': chave } });
+    var dados = await r.json().catch(function () { return {}; });
+    if (!r.ok) {
+      msg.textContent = dados.erro || ('Erro ' + r.status + ' ao ler o monitor.');
+      document.getElementById('resultado').hidden = true;
+      return;
+    }
+    sessionStorage.setItem('rt_painel_chave', chave);
+    document.getElementById('acessos').textContent = dados.acessos;
+    document.getElementById('unicos').textContent = dados.unicos;
+    document.getElementById('cliques').textContent = dados.cliquesTotal;
+
+    var pp = document.getElementById('por-produto');
+    pp.innerHTML = '';
+    var ids = Object.keys(dados.cliques || {}).sort(function (a, b) { return dados.cliques[b] - dados.cliques[a]; });
+    if (!ids.length) pp.appendChild(linha(['Nenhum clique ainda', 0]));
+    ids.forEach(function (id) { pp.appendChild(linha([nomes[id] || id, dados.cliques[id]])); });
+
+    var o = dados.origens || {};
+    document.getElementById('origens').textContent =
+      'Cliques por lugar: destaque ' + (o.hero || 0) + ' · card ' + (o.card || 0) + ' · detalhe ' + (o.modal || 0);
+    var pd = document.getElementById('por-dia');
+    pd.innerHTML = '';
+    (dados.dias || []).slice().reverse().forEach(function (d) {
+      pd.appendChild(linha([d.dia.split('-').reverse().join('/'), d.acessos, d.unicos, d.cliques]));
+    });
+    document.getElementById('atualizado').textContent = dados.atualizadoEm
+      ? 'Último evento: ' + new Date(dados.atualizadoEm).toLocaleString('pt-BR') : '';
+    document.getElementById('resultado').hidden = false;
+  }
+
+  form.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    carregar(document.getElementById('chave').value.trim())
+      .catch(function () { msg.textContent = 'Não consegui falar com a função do monitor.'; });
+  });
+
+  var salva = sessionStorage.getItem('rt_painel_chave');
+  if (salva) { document.getElementById('chave').value = salva; form.requestSubmit(); }
+})();
+</script>
+</body>
+</html>

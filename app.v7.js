@@ -65,7 +65,7 @@
       '<p class="beneficio">' + esc(p.beneficio) + '</p>' +
       '<div class="rodape-card">' + precoHTML(p) +
       '<div class="acoes-card" style="margin-top:12px">' +
-      '<a class="btn" href="' + esc(p.link) + '" target="_blank" rel="sponsored noopener" aria-label="Ver ' + esc(p.nome) + ' na Shopee (abre em nova aba)">Ver na Shopee ↗</a>' +
+      '<a class="btn" data-produto="' + esc(p.id) + '" data-origem="card" href="' + esc(p.link) + '" target="_blank" rel="sponsored noopener" aria-label="Ver ' + esc(p.nome) + ' na Shopee (abre em nova aba)">Ver na Shopee ↗</a>' +
       '<button type="button" class="btn detalhes" data-detalhe="' + esc(p.id) + '">Detalhes · o que acompanha</button>' +
       '</div>' +
       '<p class="comissao"><b>#publi</b> · ganho comissão pelo link, sem custo extra pra você</p>' +
@@ -126,6 +126,8 @@
     document.getElementById('modal-preco').innerHTML = precoHTML(p);
     var link = document.getElementById('modal-link');
     link.href = p.link;
+    link.setAttribute('data-produto', p.id);
+    link.setAttribute('data-origem', 'modal');
     link.setAttribute('aria-label', 'Ver ' + p.nome + ' na Shopee (abre em nova aba)');
     if (typeof dialogo.showModal === 'function') dialogo.showModal();
     else dialogo.setAttribute('open', '');
