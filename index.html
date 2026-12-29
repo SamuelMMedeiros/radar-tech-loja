@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.v8.css">
+<link rel="stylesheet" href="styles.v9.css">
 </head>
 <body>
 <a class="skip" href="#produtos">Pular para os produtos</a>
@@ -44,23 +44,97 @@
 
 <main>
   <!-- Destaque do dia -->
-  <section class="hero wrap" aria-labelledby="titulo-destaque">
-    <div class="destaque">
-      <picture><source media="(max-width:640px)" srcset="img/hero-mobile.jpg"><img src="img/hero-desktop.jpg" alt="Fone Sonorus Harry Potter branco e dourado ao lado da bolsinha marrom de transporte" fetchpriority="high"></picture>
-      <div class="conteudo">
-        <span class="selo-dia">★ Destaque do dia</span>
-        <h1 id="titulo-destaque">O fone do <em>Harry Potter</em> que vale pelo conjunto</h1>
-        <p>Fone Sonorus iWill Bluetooth 5.3, da loja oficial Harry Potter na Shopee, marca iWill. Vem com bolsinha de transporte e acabamento dourado de colecionador — item premium pra presentear ou guardar na coleção.</p>
-        <p class="hero-preco">R$ 169,90<small>preço de referência em 27/12/2026 · confere o preço atual na Shopee</small></p>
-        <div class="acoes">
-          <a class="btn" data-produto="fone-sonorus-hp" data-origem="hero" href="https://s.shopee.com.br/9pgzLvuwiw" target="_blank" rel="sponsored noopener" aria-label="Ver o fone Sonorus Harry Potter na Shopee (abre em nova aba)">Ver na Shopee
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-          </a>
-          <a class="btn secundario" href="#produtos">Ver os achados ↓</a>
-          <button type="button" class="btn compartilhar" data-compartilhar="fone-sonorus-hp" aria-label="Compartilhar o fone Sonorus Harry Potter"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg></button>
-          <span class="publi"><b>#publi</b> · ganho comissão pelo link, sem custo extra pra você</span>
+  <section class="hero wrap" aria-roledescription="carrossel" aria-label="Destaques da loja">
+    <div class="destaque" id="hero-carrossel">
+      <div class="slide ativa" role="group" aria-roledescription="slide" aria-label="1 de 5: Fone Sonorus Harry Potter iWill BT 5.3">
+        <picture><source media="(max-width:640px)" srcset="img/hero-mobile.jpg"><img src="img/hero-desktop.jpg" alt="Fone Sonorus Harry Potter branco e dourado ao lado da bolsinha marrom de transporte" fetchpriority="high"></picture>
+        <div class="conteudo">
+          <span class="selo-dia">★ Destaque do dia</span>
+          <h1 id="titulo-destaque">O fone do <em>Harry Potter</em> que vale pelo conjunto</h1>
+          <p>Fone Sonorus iWill Bluetooth 5.3, da loja oficial Harry Potter na Shopee, marca iWill. Vem com bolsinha de transporte e acabamento dourado de colecionador — item premium pra presentear ou guardar na coleção.</p>
+          <p class="hero-preco">R$ 169,90<small>preço de referência em 27/12/2026 · confere o preço atual na Shopee</small></p>
+          <div class="acoes">
+            <a class="btn" data-produto="fone-sonorus-hp" data-origem="hero" href="https://s.shopee.com.br/9pgzLvuwiw" target="_blank" rel="sponsored noopener" aria-label="Ver Fone Sonorus Harry Potter iWill BT 5.3 na Shopee (abre em nova aba)">Ver na Shopee <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+            <a class="btn secundario" href="#produtos">Ver os achados ↓</a>
+            <button type="button" class="btn compartilhar" data-compartilhar="fone-sonorus-hp" aria-label="Compartilhar Fone Sonorus Harry Potter iWill BT 5.3"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg></button>
+            <span class="publi"><b>#publi</b> · ganho comissão pelo link, sem custo extra pra você</span>
+          </div>
         </div>
       </div>
+      <div class="slide" role="group" aria-roledescription="slide" aria-label="2 de 5: Garrafa copo térmica Harry Potter 900ml inox" aria-hidden="true" inert>
+        <picture><img class="pos-garrafa" src="img/garrafa-hp.jpg" alt="Garrafa térmica Harry Potter 900ml em inox com estampa dos personagens" loading="lazy"></picture>
+        <div class="conteudo">
+          <span class="selo-dia">★ Destaque temático</span>
+          <h2 class="titulo-slide">A garrafa <em>Harry Potter</em> de 900ml pra água do dia inteiro</h2>
+          <p>900ml em inox parede dupla, tampa flip antivazamento com canudo e alça — água do dia inteiro sem sair do tema.</p>
+          <p class="hero-preco">R$ 78,90<small>preço de referência em 28/12/2026 · confere o preço atual na Shopee</small></p>
+          <div class="acoes">
+            <a class="btn" data-produto="garrafa-hp-900ml" data-origem="hero" href="https://s.shopee.com.br/1qejPDzBC6" target="_blank" rel="sponsored noopener" aria-label="Ver Garrafa copo térmica Harry Potter 900ml inox na Shopee (abre em nova aba)">Ver na Shopee <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+            <a class="btn secundario" href="#produtos">Ver os achados ↓</a>
+            <button type="button" class="btn compartilhar" data-compartilhar="garrafa-hp-900ml" aria-label="Compartilhar Garrafa copo térmica Harry Potter 900ml inox"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg></button>
+            <span class="publi"><b>#publi</b> · ganho comissão pelo link, sem custo extra pra você</span>
+          </div>
+        </div>
+      </div>
+      <div class="slide" role="group" aria-roledescription="slide" aria-label="3 de 5: Power bank Inova com display 22.5W" aria-hidden="true" inert>
+        <picture><img class="pos-powerbank" src="img/powerbank-inova.jpg" alt="Power bank Inova preto com display mostrando 100% ao lado da versão branca com cabos integrados" loading="lazy"></picture>
+        <div class="conteudo">
+          <span class="selo-dia">★ Destaque bateria</span>
+          <h2 class="titulo-slide">Power bank com <em>display</em> pra não chutar a carga</h2>
+          <p>Display mostrando a carga pra tu não chutar quanto sobrou, com cabos integrados USB-C e Lightning.</p>
+          <p class="hero-preco">R$ 119,90<small>preço de referência em 29/12/2026 · R$ 113,91 no Pix, oferta relâmpago na conferência; preço varia por capacidade/cor · confere o preço atual na Shopee</small></p>
+          <div class="acoes">
+            <a class="btn" data-produto="powerbank-inova-display" data-origem="hero" href="https://s.shopee.com.br/30qfy6lNXy" target="_blank" rel="sponsored noopener" aria-label="Ver Power bank Inova com display 22.5W na Shopee (abre em nova aba)">Ver na Shopee <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+            <a class="btn secundario" href="#produtos">Ver os achados ↓</a>
+            <button type="button" class="btn compartilhar" data-compartilhar="powerbank-inova-display" aria-label="Compartilhar Power bank Inova com display 22.5W"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg></button>
+            <span class="publi"><b>#publi</b> · ganho comissão pelo link, sem custo extra pra você</span>
+          </div>
+        </div>
+      </div>
+      <div class="slide" role="group" aria-roledescription="slide" aria-label="4 de 5: Caixa de som Bluetooth Inova IPX6 com FM" aria-hidden="true" inert>
+        <picture><img class="pos-caixa" src="img/caixa-inova-ipx6.jpg" alt="Caixa de som Bluetooth Inova do anúncio, com alça para transporte" loading="lazy"></picture>
+        <div class="conteudo">
+          <span class="selo-dia">★ Destaque áudio</span>
+          <h2 class="titulo-slide">Caixa de som <em>Bluetooth com FM</em> pra resenha</h2>
+          <p>Caixa pra levar pro quintal e pra resenha: Bluetooth, rádio FM e pareamento TWS pra ligar duas e fazer estéreo.</p>
+          <p class="hero-preco">R$ 99,98<small>preço de referência em 29/12/2026 · preço varia por cor na conferência · confere o preço atual na Shopee</small></p>
+          <div class="acoes">
+            <a class="btn" data-produto="caixa-inova-ipx6-fm" data-origem="hero" href="https://s.shopee.com.br/AKdJ7dRhDy" target="_blank" rel="sponsored noopener" aria-label="Ver Caixa de som Bluetooth Inova IPX6 com FM na Shopee (abre em nova aba)">Ver na Shopee <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+            <a class="btn secundario" href="#produtos">Ver os achados ↓</a>
+            <button type="button" class="btn compartilhar" data-compartilhar="caixa-inova-ipx6-fm" aria-label="Compartilhar Caixa de som Bluetooth Inova IPX6 com FM"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg></button>
+            <span class="publi"><b>#publi</b> · ganho comissão pelo link, sem custo extra pra você</span>
+          </div>
+        </div>
+      </div>
+      <div class="slide" role="group" aria-roledescription="slide" aria-label="5 de 5: Kit carregamento Turbo MFi 33W Sonserina iWill" aria-hidden="true" inert>
+        <picture><img class="pos-sonserina" src="img/kit-sonserina.jpg" alt="Fonte verde Sonserina 33W ao lado de cabo trançado USB-C para Lightning verde" loading="lazy"></picture>
+        <div class="conteudo">
+          <span class="selo-dia">★ Destaque temático</span>
+          <h2 class="titulo-slide">Kit <em>Sonserina</em> 33W pra iPhone com Lightning</h2>
+          <p>Versão Sonserina do kit oficial iWill: fonte GaN 33W verde + cabo MFi certificado pra iPhone com Lightning.</p>
+          <p class="hero-preco">R$ 144,90<small>preço de referência em 28/12/2026 · R$ 132,91 no Pix com cupom na conferência · confere o preço atual na Shopee</small></p>
+          <div class="acoes">
+            <a class="btn" data-produto="kit-sonserina-mfi-33w" data-origem="hero" href="https://s.shopee.com.br/5LEba2PNGT" target="_blank" rel="sponsored noopener" aria-label="Ver Kit carregamento Turbo MFi 33W Sonserina iWill na Shopee (abre em nova aba)">Ver na Shopee <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+            <a class="btn secundario" href="#produtos">Ver os achados ↓</a>
+            <button type="button" class="btn compartilhar" data-compartilhar="kit-sonserina-mfi-33w" aria-label="Compartilhar Kit carregamento Turbo MFi 33W Sonserina iWill"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg></button>
+            <span class="publi"><b>#publi</b> · ganho comissão pelo link, sem custo extra pra você</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-controles">
+        <div class="indicadores" role="group" aria-label="Escolher destaque">
+        <button type="button" class="indicador ativo" data-slide="0" aria-label="Mostrar destaque 1: Fone Sonorus Harry Potter iWill BT 5.3" aria-current="true"></button>
+        <button type="button" class="indicador" data-slide="1" aria-label="Mostrar destaque 2: Garrafa copo térmica Harry Potter 900ml inox"></button>
+        <button type="button" class="indicador" data-slide="2" aria-label="Mostrar destaque 3: Power bank Inova com display 22.5W"></button>
+        <button type="button" class="indicador" data-slide="3" aria-label="Mostrar destaque 4: Caixa de som Bluetooth Inova IPX6 com FM"></button>
+        <button type="button" class="indicador" data-slide="4" aria-label="Mostrar destaque 5: Kit carregamento Turbo MFi 33W Sonserina iWill"></button>
+        </div>
+        <div class="setas">
+          <button type="button" class="seta" id="hero-anterior" aria-label="Destaque anterior"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14.5 5.5-6.5 6.5 6.5 6.5"/></svg></button>
+          <button type="button" class="seta" id="hero-proximo" aria-label="Próximo destaque"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9.5 5.5 6.5 6.5-6.5 6.5"/></svg></button>
+        </div>
+      </div>
+      <p class="sr" id="hero-status" aria-live="polite"></p>
     </div>
   </section>
 
@@ -180,7 +254,7 @@
   </div>
 </dialog>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="app.v9.js" defer></script>
+<script src="app.v10.js" defer></script>
 <script src="monitor.v1.js" defer></script>
 </body>
 </html>
