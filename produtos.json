@@ -482,6 +482,145 @@
    "precoNota": "R$ 132,91 no Pix com cupom na conferência",
    "loja": "Loja oficial Harry Potter na Shopee (marca iWill)",
    "busca": "harry potter sonserina kit carregamento turbo mfi 33w iphone lightning iwill oficial gan"
+  },
+  {
+   "id": "powerbank-inova-display",
+   "nome": "Power bank Inova com display 22.5W",
+   "categorias": [
+    "bateria"
+   ],
+   "beneficio": "Display mostrando a carga pra tu não chutar quanto sobrou, com cabos integrados USB-C e Lightning.",
+   "specsChave": "Display de carga · 22.5W compartilhado · cabos integrados",
+   "specs": [
+    [
+     "Capacidade",
+     "variações 10.000 e 20.000mAh anunciadas, não testadas por nós — confira a variação escolhida, o preço muda"
+    ],
+    [
+     "Variações",
+     "preto e branco; Branco 20.000mAh estava indisponível na conferência de 29/12/2026"
+    ],
+    [
+     "Saídas",
+     "cabos integrados curtos USB-C + Lightning, portas USB-C (entrada/saída) e USB-A; 22.5W é compartilhado, não por saída"
+    ],
+    [
+     "Tamanho",
+     "grande e pesado (~440g) — não é modelo mini de bolso"
+    ],
+    [
+     "Recarga",
+     "USB-C; fonte não acompanha"
+    ],
+    [
+     "Garantia",
+     "anúncio diverge (sem garantia × 3 meses) — não prometa garantia"
+    ]
+   ],
+   "acompanha": [
+    "Power bank Inova com display (cabos integrados USB-C e Lightning)"
+   ],
+   "imagem": "img/powerbank-inova.jpg",
+   "alt": "Power bank Inova preto com display mostrando 100% ao lado da versão branca com cabos integrados",
+   "link": "https://s.shopee.com.br/30qfy6lNXy",
+   "ordem": 11,
+   "precoRef": 119.9,
+   "precoData": "29/12/2026",
+   "precoNota": "R$ 113,91 no Pix, oferta relâmpago na conferência; preço varia por capacidade/cor",
+   "loja": "Inova Loja Oficial na Shopee",
+   "busca": "power bank inova display 20000mah 10000mah 22.5w bateria externa cabo integrado lightning tipo-c"
+  },
+  {
+   "id": "kit-35w-lehmox",
+   "nome": "Kit carregador turbo 35W LEHMOX fonte + cabo USB-C",
+   "categorias": [
+    "carregadores",
+    "cabos"
+   ],
+   "beneficio": "Fonte e cabo juntos pra não errar a dupla — marca LEHMOX, vendido pela SYANG de Patos de Minas.",
+   "specsChave": "Fonte USB-C 35W · cabo C-C de 1 metro · marca LEHMOX",
+   "specs": [
+    [
+     "Kit",
+     "1 fonte USB-C 35W + 1 cabo USB-C → USB-C de 1 metro (fotos com 2 cabos são ilustrativas)"
+    ],
+    [
+     "Marca",
+     "LEHMOX LE156 — não é Apple, apesar do título do anúncio"
+    ],
+    [
+     "Serve em",
+     "Android USB-C e iPhone 15 ou mais novo"
+    ],
+    [
+     "Não serve",
+     "iPhone Lightning (até o 14) e fonte USB-A antiga"
+    ],
+    [
+     "Potência",
+     "35W é o teto da fonte; quem manda é a compatibilidade do aparelho"
+    ],
+    [
+     "Garantia",
+     "anúncio diverge (sem garantia × 90 dias) — não prometa garantia"
+    ]
+   ],
+   "acompanha": [
+    "Fonte turbo USB-C 35W LEHMOX",
+    "Cabo USB-C → USB-C de 1 metro"
+   ],
+   "imagem": "img/kit-35w-lehmox.jpg",
+   "alt": "Fonte branca LEHMOX 35W ao lado de cabo USB-C enrolado de 1 metro",
+   "link": "https://s.shopee.com.br/5frQkCKbkV",
+   "ordem": 12,
+   "precoRef": 59.99,
+   "precoData": "28/12/2026",
+   "precoNota": "R$ 58,79 com cupom na conferência",
+   "loja": "SYANG Sua loja na Shopee (Patos de Minas/MG)",
+   "busca": "kit carregador turbo 35w lehmox fonte cabo usb-c tipo-c syang iphone android"
+  },
+  {
+   "id": "kit-2-cabos-usba-usbc",
+   "nome": "Kit 2 cabos USB-A → USB-C 2 metros reforçados",
+   "categorias": [
+    "cabos"
+   ],
+   "beneficio": "Dois cabos longos de 2 metros: um em casa, um no carro — carrega no sofá sem ficar preso na tomada.",
+   "specsChave": "Kit com 2 · 2 metros cada · USB-A → USB-C trançado",
+   "specs": [
+    [
+     "Pontas",
+     "USB-A → USB-C (exige fonte ou power bank com saída USB-A; não é C-C nem Lightning)"
+    ],
+    [
+     "Potência",
+     "120W/6A é o teto do cabo; USB-A não entrega PD e a carga depende de fonte e aparelho"
+    ],
+    [
+     "Serve em",
+     "Android Tipo-C e iPhone 15 ou mais novo"
+    ],
+    [
+     "Cor",
+     "sortida, sem escolha (foto mostra preto)"
+    ],
+    [
+     "Marca",
+     "x-cell; garantia de 1 mês pelo fornecedor citada no anúncio"
+    ]
+   ],
+   "acompanha": [
+    "2 cabos USB-A → USB-C de 2 metros (sem fonte)"
+   ],
+   "imagem": "img/kit-2-cabos.jpg",
+   "alt": "Pontas USB-A e USB-C de cabo trançado preto do kit com 2 unidades",
+   "link": "https://s.shopee.com.br/qmAyoGGRv",
+   "ordem": 13,
+   "precoRef": 39.9,
+   "precoData": "27/12/2026",
+   "precoNota": "R$ 39,50 com cupom na conferência",
+   "loja": "Shop Aquarela na Shopee",
+   "busca": "kit 2 cabos usb-a tipo-c 2 metros reforçado trançado 120w 6a x-cell"
   }
  ]
 }
