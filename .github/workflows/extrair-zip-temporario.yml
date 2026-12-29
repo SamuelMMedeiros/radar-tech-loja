@@ -1,0 +1,25 @@
+name: Extrair zip da loja (temporario)
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  extrair:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extrair zip e remover workflow
+        run: |
+          unzip -o radar-tech-loja-site.zip
+          rm -f .github/workflows/extrair-zip-temporario.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Sem alteracoes para commitar."
+          else
+            git commit -m "Hero mobile 780px (extracao do zip styles.v11)"
+            git push
+          fi
