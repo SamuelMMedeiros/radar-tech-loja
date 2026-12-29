@@ -37,3 +37,14 @@
   [headers.values]
     X-Robots-Tag = "noindex, nofollow"
     Cache-Control = "public, max-age=0, must-revalidate"
+
+# Imagens de compartilhamento servidas pela função og.mjs (binário em base64).
+[[redirects]]
+  from = "/og-radar-tech.jpg"
+  to = "/.netlify/functions/og"
+  status = 200
+
+[[redirects]]
+  from = "/apple-touch-icon.png"
+  to = "/.netlify/functions/og?img=icon"
+  status = 200
