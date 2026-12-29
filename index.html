@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.v12.css">
+<link rel="stylesheet" href="styles.v13.css">
 </head>
 <body>
 <a class="skip" href="#produtos">Pular para os produtos</a>
@@ -67,7 +67,7 @@
           <span class="selo-dia">★ Destaque temático</span>
           <h2 class="titulo-slide">A garrafa <em>Harry Potter</em> de 900ml pra água do dia inteiro</h2>
           <p>900ml em inox parede dupla, tampa flip antivazamento com canudo e alça — água do dia inteiro sem sair do tema.</p>
-          <p class="hero-preco">R$ 78,90<small>preço de referência em 28/12/2026 · confere o preço atual na Shopee</small></p>
+          <p class="hero-preco">R$ 78,90<small>preço de referência em 28/12/2026 · estampa Harry Potter é a variação “-2” · confere o preço atual na Shopee</small></p>
           <div class="acoes">
             <a class="btn" data-produto="garrafa-hp-900ml" data-origem="hero" href="https://s.shopee.com.br/1qejPDzBC6" target="_blank" rel="sponsored noopener" aria-label="Ver Garrafa copo térmica Harry Potter 900ml inox na Shopee (abre em nova aba)">Ver na Shopee <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
             <a class="btn secundario" href="#produtos">Ver os achados ↓</a>
@@ -141,7 +141,7 @@
   <!-- Categorias + grade -->
   <section class="cats wrap" id="produtos" aria-labelledby="titulo-cats">
     <h2 id="titulo-cats">Achados no radar</h2>
-    <p class="sub">Critério simples: lemos o anúncio inteiro antes de postar e destacamos o que importa em cada card — benefício, specs e o que acompanha. Achados e preços de referência conferidos em 27/12/2026.</p>
+    <p class="sub">Critério simples: lemos o anúncio inteiro antes de postar e destacamos o que importa em cada card — benefício, specs e o que acompanha. Preço de referência com a data da conferência em cada card — o valor que vale é o da Shopee.</p>
     <div class="toolbar">
       <div class="chips" id="chips" role="group" aria-label="Filtrar por categoria"></div>
       <label class="ordenar">Ordenar
@@ -241,6 +241,7 @@
       <span class="cats-tag" id="modal-cats"></span>
       <h2 id="modal-nome"></h2>
       <p id="modal-beneficio" style="color:var(--rt-muted)"></p>
+      <p id="modal-alerta" style="font-size:.9rem;color:#6B4E00;background:#FFF6DE;border:1px solid #F0DFA8;border-radius:12px;padding:10px 13px;display:none"></p>
       <h3>Especificações</h3>
       <table class="modal-specs"><tbody id="modal-specs"></tbody></table>
       <h3>O que acompanha</h3>
@@ -254,7 +255,7 @@
   </div>
 </dialog>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="app.v10.js" defer></script>
-<script src="monitor.v1.js" defer></script>
+<script src="app.v11.js" defer></script>
+<script src="monitor.v2.js" defer></script>
 </body>
 </html>

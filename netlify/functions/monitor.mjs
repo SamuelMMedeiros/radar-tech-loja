@@ -14,9 +14,11 @@ const MAX_PRODUTOS = 200;     // teto de ids de produto distintos
 const RE_VID = /^[A-Za-z0-9-]{8,64}$/;
 const RE_PRODUTO = /^[a-z0-9-]{1,64}$/;
 const ORIGENS = new Set(['card', 'modal', 'hero']);
+const RE_CAMPANHA = /^[A-Za-z0-9-]{1,48}$/; // código ?origem=RT-... (sem dado pessoal)
+const MAX_CAMPANHAS = 200;
 
 export function dadosVazios() {
-  return { acessos: 0, unicos: [], cliquesTotal: 0, cliques: {}, origens: {}, dias: {}, atualizadoEm: null };
+  return { acessos: 0, unicos: [], cliquesTotal: 0, cliques: {}, origens: {}, campanhas: {}, dias: {}, atualizadoEm: null };
 }
 
 export function hashVisitante(vid) {
@@ -31,9 +33,15 @@ export function aplicarEvento(dados, evento, hash, dia) {
   d.cliquesTotal = d.cliquesTotal || 0;
   d.cliques = d.cliques && typeof d.cliques === 'object' ? d.cliques : {};
   d.origens = d.origens && typeof d.origens === 'object' ? d.origens : {};
+  d.campanhas = d.campanhas && typeof d.campanhas === 'object' ? d.campanhas : {};
   d.dias = d.dias && typeof d.dias === 'object' ? d.dias : {};
 
   const hoje = d.dias[dia] || (d.dias[dia] = { acessos: 0, unicos: [], cliques: 0 });
+
+  if (evento.campanha && (Object.hasOwn(d.campanhas, evento.campanha) || Object.keys(d.campanhas).length < MAX_CAMPANHAS)) {
+    const c = d.campanhas[evento.campanha] || (d.campanhas[evento.campanha] = { visitas: 0, cliques: 0 });
+    if (evento.tipo === 'visita') c.visitas += 1; else c.cliques += 1;
+  }
 
   if (evento.tipo === 'visita') {
     d.acessos += 1;
@@ -72,6 +80,7 @@ export function resumir(dados) {
     cliquesTotal: d.cliquesTotal || 0,
     cliques: d.cliques || {},
     origens: d.origens || {},
+    campanhas: d.campanhas || {},
     dias,
     atualizadoEm: d.atualizadoEm || null,
   };
@@ -125,6 +134,7 @@ export default async (req) => {
     return json(400, { erro: 'Evento inválido.' });
   }
   const evento = { tipo };
+  if (typeof corpo.campanha === 'string' && RE_CAMPANHA.test(corpo.campanha)) evento.campanha = corpo.campanha;
   if (tipo === 'clique') {
     if (typeof corpo.produto !== 'string' || !RE_PRODUTO.test(corpo.produto)) {
       return json(400, { erro: 'Produto inválido.' });

@@ -3,7 +3,7 @@
   publish = "."
   functions = "netlify/functions"
 
-# HTML e JSON sempre frescos; assets versionados (styles.v7.css/app.v8.js/monitor.v1.js) com cache longo.
+# HTML e JSON sempre frescos; assets versionados (styles.v13.css/app.v11.js/monitor.v2.js) com cache longo.
 # Ao mudar CSS/JS, suba a versão no nome do arquivo e no index.html (anti-cache).
 [[headers]]
   for = "/*.html"
@@ -16,12 +16,12 @@
     Cache-Control = "public, max-age=0, must-revalidate"
 
 [[headers]]
-  for = "/*.v7.css"
+  for = "/*.css"
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
 
 [[headers]]
-  for = "/*.v8.js"
+  for = "/*.js"
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
 
@@ -30,10 +30,6 @@
   [headers.values]
     Cache-Control = "public, max-age=604800"
 
-[[headers]]
-  for = "/monitor.v1.js"
-  [headers.values]
-    Cache-Control = "public, max-age=31536000, immutable"
 
 # Painel oculto do monitor: fora de buscador (a proteção real é a chave na função).
 [[headers]]

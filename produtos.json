@@ -1,5 +1,5 @@
 {
- "_como_atualizar": "Copie um bloco de 'produtos' e troque os campos. precoRef é preço de referência DATADO (precoData) — nunca preço sem data; precoNota declara oferta/cupom. categorias: ids de 'categorias' (pode ter mais de uma; categoria sem produto some do menu sozinha). specs: pares [rótulo, valor], use 'não informado no anúncio' quando faltar. destaque:true = destaque do dia (atualize também o hero no index.html). Depois de editar, publique de novo.",
+ "_como_atualizar": "Copie um bloco de 'produtos' e troque os campos. precoRef é preço de referência DATADO (precoData) — nunca preço sem data; precoNota declara oferta/cupom. categorias: ids de 'categorias' (pode ter mais de uma; categoria sem produto some do menu sozinha). specs: pares [rótulo, valor], use 'não informado no anúncio' quando faltar. destaque:true = destaque do dia (atualize também o hero no index.html). Depois de editar, publique de novo. alerta (opcional): limitação/variação/esgotado curto, exibido no card antes do clique — só fato do anúncio com data quando for estoque.",
  "categorias": [
   {
    "icone": "🎧",
@@ -66,13 +66,13 @@
    "id": "fone-sonorus-hp",
    "imagem": "img/fone-hp.jpg",
    "link": "https://s.shopee.com.br/9pgzLvuwiw",
+   "loja": "Loja oficial Harry Potter na Shopee (marca iWill)",
    "nome": "Fone Sonorus Harry Potter iWill BT 5.3",
    "ordem": 1,
-   "precoRef": 169.9,
+   "precoData": "27/12/2026",
    "precoNota": "",
-   "loja": "Loja oficial Harry Potter na Shopee (marca iWill)",
+   "precoRef": 169.9,
    "selo": "Bom pra presente",
-   "specsChave": "Bluetooth 5.3 · autonomia anunciada até 4,5h (13,5h com a case)",
    "specs": [
     [
      "Bluetooth",
@@ -91,7 +91,7 @@
      "não listados no anúncio"
     ]
    ],
-   "precoData": "27/12/2026"
+   "specsChave": "Bluetooth 5.3 · autonomia anunciada até 4,5h (13,5h com a case)"
   },
   {
    "acompanha": [
@@ -99,6 +99,7 @@
     "Case de carga com visor",
     "Borrachas extras (confirme no anúncio)"
    ],
+   "alerta": "Antes de pedir: a entrada de carga diverge no anúncio — confere lá.",
    "alt": "Fone E6S preto com a case aberta mostrando o visor de carga, sobre base vermelha",
    "beneficio": "Case com visor de carga e encaixe discreto pra treino e dia a dia, sem fio atrapalhando.",
    "busca": "fone bluetooth intra-auricular case visor treino gamer jogo sem fio",
@@ -109,12 +110,12 @@
    "id": "fone-e6s",
    "imagem": "img/fone-e6s.jpg",
    "link": "https://s.shopee.com.br/1BP11wxs8O",
+   "loja": "Loja vendedora na Shopee — confere o nome no anúncio",
    "nome": "Fone E6S Bluetooth 5.1",
    "ordem": 2,
-   "precoRef": 57.98,
+   "precoData": "27/12/2026",
    "precoNota": "",
-   "loja": "Loja vendedora na Shopee — confere o nome no anúncio",
-   "specsChave": "Bluetooth 5.1 · autonomia anunciada ~2,5h por carga",
+   "precoRef": 57.98,
    "specs": [
     [
      "Bluetooth",
@@ -141,13 +142,14 @@
      "confirme no anúncio — a descrição traz informações desencontradas"
     ]
    ],
-   "precoData": "27/12/2026"
+   "specsChave": "Bluetooth 5.1 · autonomia anunciada ~2,5h por carga"
   },
   {
    "acompanha": [
     "Power bank mini XQW",
     "Cabo embutido (confirme o conector da variação escolhida)"
    ],
+   "alerta": "Confere o conector da variação (Tipo-C ou Lightning); fonte pra recarregar não acompanha.",
    "alt": "Power bank mini rosa com alça, carregando na tomada da parede",
    "beneficio": "Formato cápsula que encaixa direto no celular e cabe no bolso da calça — socorro pra bateria no fim do dia.",
    "busca": "power bank bateria externa mini capsula 10000mah iphone lightning tipo-c viagem",
@@ -158,12 +160,12 @@
    "id": "powerbank-xqw",
    "imagem": "img/powerbank.jpg",
    "link": "https://s.shopee.com.br/115apeGWAr",
+   "loja": "Loja vendedora na Shopee — confere o nome no anúncio",
    "nome": "Power bank mini 10.000mAh* XQW",
    "ordem": 3,
-   "precoRef": 31.99,
+   "precoData": "27/12/2026",
    "precoNota": "oferta relâmpago em 27/12/2026",
-   "loja": "Loja vendedora na Shopee — confere o nome no anúncio",
-   "specsChave": "10.000mAh* anunciada · formato cápsula, encaixa no celular",
+   "precoRef": 31.99,
    "specs": [
     [
      "Capacidade",
@@ -182,7 +184,7 @@
      "não acompanha"
     ]
    ],
-   "precoData": "27/12/2026"
+   "specsChave": "10.000mAh* anunciada · formato cápsula, encaixa no celular"
   },
   {
    "acompanha": [
@@ -199,12 +201,12 @@
    "id": "carregador-hrebos",
    "imagem": "img/carregador.jpg",
    "link": "https://s.shopee.com.br/4VfT05GK8r",
+   "loja": "Loja vendedora na Shopee — confere o nome no anúncio",
    "nome": "Kit carregador Hrebos PD 20W",
    "ordem": 4,
-   "precoRef": 34.9,
+   "precoData": "27/12/2026",
    "precoNota": "",
-   "loja": "Loja vendedora na Shopee — confere o nome no anúncio",
-   "specsChave": "PD 20W · cabo USB-C × USB-C no kit",
+   "precoRef": 34.9,
    "specs": [
     [
      "Potência",
@@ -219,13 +221,14 @@
      "não informado no anúncio"
     ]
    ],
-   "precoData": "27/12/2026"
+   "specsChave": "PD 20W · cabo USB-C × USB-C no kit"
   },
   {
    "acompanha": [
     "Caixa de som RS-02",
     "Cabo de carga (confirme no anúncio)"
    ],
+   "alerta": "Fonte de carga não acompanha.",
    "alt": "Caixa de som RS-02 preta e redonda sobre mesa de madeira, com anéis de som ao redor",
    "beneficio": "Mini caixa que usa a superfície como alto-falante: apoia na mesa e o som se espalha pelo ambiente.",
    "busca": "caixa de som audio ressonancia bluetooth tws mini presente festa",
@@ -238,12 +241,12 @@
    "imagem": "img/caixa-rs02.jpg",
    "imagemPosicao": "50% 88%",
    "link": "https://s.shopee.com.br/70MnygK8wL",
+   "loja": "Loja vendedora na Shopee — confere o nome no anúncio",
    "nome": "Caixa de som RS-02 por ressonância",
    "ordem": 5,
-   "precoRef": 52.99,
+   "precoData": "27/12/2026",
    "precoNota": "R$ 42,99 com cupom em 27/12/2026",
-   "loja": "Loja vendedora na Shopee — confere o nome no anúncio",
-   "specsChave": "Bluetooth 5.3 · som por ressonância na superfície",
+   "precoRef": 52.99,
    "specs": [
     [
      "Bluetooth",
@@ -266,16 +269,28 @@
      "não acompanha"
     ]
    ],
-   "precoData": "27/12/2026"
+   "specsChave": "Bluetooth 5.3 · som por ressonância na superfície"
   },
   {
-   "id": "garrafa-hp-900ml",
-   "nome": "Garrafa copo térmica Harry Potter 900ml inox",
+   "acompanha": [
+    "1 garrafa térmica 900ml na variação escolhida"
+   ],
+   "alerta": "Estampa Harry Potter é a variação “-2” — confere a miniatura antes de fechar.",
+   "alt": "Garrafa térmica Harry Potter 900ml em inox com estampa dos personagens",
+   "beneficio": "900ml em inox parede dupla, tampa flip antivazamento com canudo e alça — água do dia inteiro sem sair do tema.",
+   "busca": "harry potter garrafa termica 900ml inox copo tumbler presente tematico",
    "categorias": [
     "tematicos"
    ],
-   "beneficio": "900ml em inox parede dupla, tampa flip antivazamento com canudo e alça — água do dia inteiro sem sair do tema.",
-   "specsChave": "900ml · inox parede dupla · tampa flip com canudo e alça",
+   "id": "garrafa-hp-900ml",
+   "imagem": "img/garrafa-hp.jpg",
+   "link": "https://s.shopee.com.br/1qejPDzBC6",
+   "loja": "cute copo (Shopee)",
+   "nome": "Garrafa copo térmica Harry Potter 900ml inox",
+   "ordem": 6,
+   "precoData": "28/12/2026",
+   "precoNota": "",
+   "precoRef": 78.9,
    "specs": [
     [
      "Capacidade",
@@ -302,27 +317,29 @@
      "importada (China); sem garantia do vendedor"
     ]
    ],
-   "acompanha": [
-    "1 garrafa térmica 900ml na variação escolhida"
-   ],
-   "imagem": "img/garrafa-hp.jpg",
-   "alt": "Garrafa térmica Harry Potter 900ml em inox com estampa dos personagens",
-   "link": "https://s.shopee.com.br/1qejPDzBC6",
-   "ordem": 6,
-   "precoRef": 78.9,
-   "precoData": "28/12/2026",
-   "precoNota": "",
-   "loja": "cute copo (Shopee)",
-   "busca": "harry potter garrafa termica 900ml inox copo tumbler presente tematico"
+   "specsChave": "900ml · inox parede dupla · tampa flip com canudo e alça"
   },
   {
-   "id": "caneca-hp-300ml",
-   "nome": "Caneca de vidro Harry Potter 300ml licenciada",
+   "acompanha": [
+    "1 caneca de vidro 300ml na estampa escolhida",
+    "Caixa presenteável"
+   ],
+   "alerta": "Edwiges estava esgotada em 28/12/2026; na conferência, só Relíquias da Morte e Pomo de Ouro.",
+   "alt": "Caneca de vidro Harry Potter 300ml da coleção licenciada com a caixa ao lado",
+   "beneficio": "Vidro 300ml da coleção licenciada Warner Bros, com caixa presenteável — café da manhã com cara de Hogwarts.",
+   "busca": "harry potter caneca vidro 300ml licenciada warner bros reliquias pomo ouro presente",
    "categorias": [
     "tematicos"
    ],
-   "beneficio": "Vidro 300ml da coleção licenciada Warner Bros, com caixa presenteável — café da manhã com cara de Hogwarts.",
-   "specsChave": "300ml · vidro · coleção licenciada Warner Bros",
+   "id": "caneca-hp-300ml",
+   "imagem": "img/caneca-hp.jpg",
+   "link": "https://s.shopee.com.br/9ARK8sG6Og",
+   "loja": "Nik Presentes (Shopee)",
+   "nome": "Caneca de vidro Harry Potter 300ml licenciada",
+   "ordem": 7,
+   "precoData": "28/12/2026",
+   "precoNota": "",
+   "precoRef": 40.0,
    "specs": [
     [
      "Capacidade",
@@ -353,28 +370,28 @@
      "sem garantia do vendedor"
     ]
    ],
-   "acompanha": [
-    "1 caneca de vidro 300ml na estampa escolhida",
-    "Caixa presenteável"
-   ],
-   "imagem": "img/caneca-hp.jpg",
-   "alt": "Caneca de vidro Harry Potter 300ml da coleção licenciada com a caixa ao lado",
-   "link": "https://s.shopee.com.br/9ARK8sG6Og",
-   "ordem": 7,
-   "precoRef": 40.0,
-   "precoData": "28/12/2026",
-   "precoNota": "",
-   "loja": "Nik Presentes (Shopee)",
-   "busca": "harry potter caneca vidro 300ml licenciada warner bros reliquias pomo ouro presente"
+   "specsChave": "300ml · vidro · coleção licenciada Warner Bros"
   },
   {
-   "id": "apoio-livros-hp",
-   "nome": "Apoio mágico de livros Harry Potter",
+   "acompanha": [
+    "1 apoio de livros (livros não acompanham)"
+   ],
+   "alerta": "Medida incompleta no anúncio (só 7cm); livros não acompanham.",
+   "alt": "Apoio de livros com miniatura de bruxo segurando uma fileira de livros inclinados",
+   "beneficio": "O bruxinho de varinha em punho parece segurar a fileira de livros sozinho — truque de base escondida que vira decoração de estante.",
+   "busca": "harry potter apoio livros suporte decorativo estante aparador presente",
    "categorias": [
     "tematicos"
    ],
-   "beneficio": "O bruxinho de varinha em punho parece segurar a fileira de livros sozinho — truque de base escondida que vira decoração de estante.",
-   "specsChave": "Suporte decorativo de estante · 1 unidade",
+   "id": "apoio-livros-hp",
+   "imagem": "img/apoio-livros-hp.jpg",
+   "link": "https://s.shopee.com.br/AUwhjX5hmQ",
+   "loja": "@Kacarekos (Shopee) · marca 3D Já",
+   "nome": "Apoio mágico de livros Harry Potter",
+   "ordem": 8,
+   "precoData": "28/12/2026",
+   "precoNota": "",
+   "precoRef": 45.0,
    "specs": [
     [
      "Tipo",
@@ -401,29 +418,30 @@
      "não acompanham"
     ]
    ],
-   "acompanha": [
-    "1 apoio de livros (livros não acompanham)"
-   ],
-   "imagem": "img/apoio-livros-hp.jpg",
-   "alt": "Apoio de livros com miniatura de bruxo segurando uma fileira de livros inclinados",
-   "link": "https://s.shopee.com.br/AUwhjX5hmQ",
-   "ordem": 8,
-   "precoRef": 45.0,
-   "precoData": "28/12/2026",
-   "precoNota": "",
-   "loja": "@Kacarekos (Shopee) · marca 3D Já",
-   "busca": "harry potter apoio livros suporte decorativo estante aparador presente"
+   "specsChave": "Suporte decorativo de estante · 1 unidade"
   },
   {
-   "id": "kit-grifinoria-usbc-33w",
-   "nome": "Kit carregamento Turbo USB-C 33W Grifinória iWill",
+   "acompanha": [
+    "Fonte turbo GaN 33W Grifinória",
+    "Cabo USB-C → USB-C trançado 1,2m"
+   ],
+   "alt": "Fonte vermelha Grifinória 33W ao lado de cabo trançado USB-C vermelho e dourado",
+   "beneficio": "Kit oficial iWill da coleção Harry Potter: fonte GaN 33W vermelha com o brasão da Grifinória + cabo USB-C trançado.",
+   "busca": "harry potter grifinoria kit carregamento turbo usb-c 33w iwill oficial cabo fonte gan",
    "categorias": [
     "carregadores",
     "cabos",
     "tematicos"
    ],
-   "beneficio": "Kit oficial iWill da coleção Harry Potter: fonte GaN 33W vermelha com o brasão da Grifinória + cabo USB-C trançado.",
-   "specsChave": "33W GaN · cabo USB-C nas duas pontas · oficial iWill",
+   "id": "kit-grifinoria-usbc-33w",
+   "imagem": "img/kit-grifinoria.jpg",
+   "link": "https://s.shopee.com.br/5VY1mLOjvU",
+   "loja": "Loja oficial Harry Potter na Shopee (marca iWill)",
+   "nome": "Kit carregamento Turbo USB-C 33W Grifinória iWill",
+   "ordem": 9,
+   "precoData": "28/12/2026",
+   "precoNota": "R$ 104,41 no Pix com cupom na conferência",
+   "precoRef": 114.9,
    "specs": [
     [
      "Fonte",
@@ -442,30 +460,30 @@
      "iPhone 14 ou inferior (Lightning) precisa de outro cabo — pra ele é o kit Sonserina MFi"
     ]
    ],
-   "acompanha": [
-    "Fonte turbo GaN 33W Grifinória",
-    "Cabo USB-C → USB-C trançado 1,2m"
-   ],
-   "imagem": "img/kit-grifinoria.jpg",
-   "alt": "Fonte vermelha Grifinória 33W ao lado de cabo trançado USB-C vermelho e dourado",
-   "link": "https://s.shopee.com.br/5VY1mLOjvU",
-   "ordem": 9,
-   "precoRef": 114.9,
-   "precoData": "28/12/2026",
-   "precoNota": "R$ 104,41 no Pix com cupom na conferência",
-   "loja": "Loja oficial Harry Potter na Shopee (marca iWill)",
-   "busca": "harry potter grifinoria kit carregamento turbo usb-c 33w iwill oficial cabo fonte gan"
+   "specsChave": "33W GaN · cabo USB-C nas duas pontas · oficial iWill"
   },
   {
-   "id": "kit-sonserina-mfi-33w",
-   "nome": "Kit carregamento Turbo MFi 33W Sonserina iWill",
+   "acompanha": [
+    "Fonte turbo GaN 33W Sonserina",
+    "Cabo USB-C → Lightning MFi certificado 1,2m"
+   ],
+   "alt": "Fonte verde Sonserina 33W ao lado de cabo trançado USB-C para Lightning verde",
+   "beneficio": "Versão Sonserina do kit oficial iWill: fonte GaN 33W verde + cabo MFi certificado pra iPhone com Lightning.",
+   "busca": "harry potter sonserina kit carregamento turbo mfi 33w iphone lightning iwill oficial gan",
    "categorias": [
     "carregadores",
     "cabos",
     "tematicos"
    ],
-   "beneficio": "Versão Sonserina do kit oficial iWill: fonte GaN 33W verde + cabo MFi certificado pra iPhone com Lightning.",
-   "specsChave": "33W GaN · cabo USB-C → Lightning MFi · oficial iWill",
+   "id": "kit-sonserina-mfi-33w",
+   "imagem": "img/kit-sonserina.jpg",
+   "link": "https://s.shopee.com.br/5LEba2PNGT",
+   "loja": "Loja oficial Harry Potter na Shopee (marca iWill)",
+   "nome": "Kit carregamento Turbo MFi 33W Sonserina iWill",
+   "ordem": 10,
+   "precoData": "28/12/2026",
+   "precoNota": "R$ 132,91 no Pix com cupom na conferência",
+   "precoRef": 144.9,
    "specs": [
     [
      "Fonte",
@@ -484,28 +502,28 @@
      "iPhone 15+ e Android usam só a fonte, com outro cabo USB-C — pra eles é o kit Grifinória"
     ]
    ],
-   "acompanha": [
-    "Fonte turbo GaN 33W Sonserina",
-    "Cabo USB-C → Lightning MFi certificado 1,2m"
-   ],
-   "imagem": "img/kit-sonserina.jpg",
-   "alt": "Fonte verde Sonserina 33W ao lado de cabo trançado USB-C para Lightning verde",
-   "link": "https://s.shopee.com.br/5LEba2PNGT",
-   "ordem": 10,
-   "precoRef": 144.9,
-   "precoData": "28/12/2026",
-   "precoNota": "R$ 132,91 no Pix com cupom na conferência",
-   "loja": "Loja oficial Harry Potter na Shopee (marca iWill)",
-   "busca": "harry potter sonserina kit carregamento turbo mfi 33w iphone lightning iwill oficial gan"
+   "specsChave": "33W GaN · cabo USB-C → Lightning MFi · oficial iWill"
   },
   {
-   "id": "powerbank-inova-display",
-   "nome": "Power bank Inova com display 22.5W",
+   "acompanha": [
+    "Power bank Inova com display (cabos integrados USB-C e Lightning)"
+   ],
+   "alerta": "Preço muda por capacidade/cor; Branco 20.000mAh estava indisponível em 29/12/2026.",
+   "alt": "Power bank Inova preto com display mostrando 100% ao lado da versão branca com cabos integrados",
+   "beneficio": "Display mostrando a carga pra tu não chutar quanto sobrou, com cabos integrados USB-C e Lightning.",
+   "busca": "power bank inova display 20000mah 10000mah 22.5w bateria externa cabo integrado lightning tipo-c",
    "categorias": [
     "bateria"
    ],
-   "beneficio": "Display mostrando a carga pra tu não chutar quanto sobrou, com cabos integrados USB-C e Lightning.",
-   "specsChave": "Display de carga · 22.5W compartilhado · cabos integrados",
+   "id": "powerbank-inova-display",
+   "imagem": "img/powerbank-inova.jpg",
+   "link": "https://s.shopee.com.br/30qfy6lNXy",
+   "loja": "Inova Loja Oficial na Shopee",
+   "nome": "Power bank Inova com display 22.5W",
+   "ordem": 11,
+   "precoData": "29/12/2026",
+   "precoNota": "R$ 113,91 no Pix, oferta relâmpago na conferência; preço varia por capacidade/cor",
+   "precoRef": 119.9,
    "specs": [
     [
      "Capacidade",
@@ -532,28 +550,29 @@
      "anúncio diverge (sem garantia × 3 meses) — não prometa garantia"
     ]
    ],
-   "acompanha": [
-    "Power bank Inova com display (cabos integrados USB-C e Lightning)"
-   ],
-   "imagem": "img/powerbank-inova.jpg",
-   "alt": "Power bank Inova preto com display mostrando 100% ao lado da versão branca com cabos integrados",
-   "link": "https://s.shopee.com.br/30qfy6lNXy",
-   "ordem": 11,
-   "precoRef": 119.9,
-   "precoData": "29/12/2026",
-   "precoNota": "R$ 113,91 no Pix, oferta relâmpago na conferência; preço varia por capacidade/cor",
-   "loja": "Inova Loja Oficial na Shopee",
-   "busca": "power bank inova display 20000mah 10000mah 22.5w bateria externa cabo integrado lightning tipo-c"
+   "specsChave": "Display de carga · 22.5W compartilhado · cabos integrados"
   },
   {
-   "id": "kit-35w-lehmox",
-   "nome": "Kit carregador turbo 35W LEHMOX fonte + cabo USB-C",
+   "acompanha": [
+    "Fonte turbo USB-C 35W LEHMOX",
+    "Cabo USB-C → USB-C de 1 metro"
+   ],
+   "alt": "Fonte branca LEHMOX 35W ao lado de cabo USB-C enrolado de 1 metro",
+   "beneficio": "Fonte e cabo juntos pra não errar a dupla — marca LEHMOX, vendido pela SYANG de Patos de Minas.",
+   "busca": "kit carregador turbo 35w lehmox fonte cabo usb-c tipo-c syang iphone android",
    "categorias": [
     "carregadores",
     "cabos"
    ],
-   "beneficio": "Fonte e cabo juntos pra não errar a dupla — marca LEHMOX, vendido pela SYANG de Patos de Minas.",
-   "specsChave": "Fonte USB-C 35W · cabo C-C de 1 metro · marca LEHMOX",
+   "id": "kit-35w-lehmox",
+   "imagem": "img/kit-35w-lehmox.jpg",
+   "link": "https://s.shopee.com.br/5frQkCKbkV",
+   "loja": "SYANG Sua loja na Shopee (Patos de Minas/MG)",
+   "nome": "Kit carregador turbo 35W LEHMOX fonte + cabo USB-C",
+   "ordem": 12,
+   "precoData": "28/12/2026",
+   "precoNota": "R$ 58,79 com cupom na conferência",
+   "precoRef": 59.99,
    "specs": [
     [
      "Kit",
@@ -580,28 +599,27 @@
      "anúncio diverge (sem garantia × 90 dias) — não prometa garantia"
     ]
    ],
-   "acompanha": [
-    "Fonte turbo USB-C 35W LEHMOX",
-    "Cabo USB-C → USB-C de 1 metro"
-   ],
-   "imagem": "img/kit-35w-lehmox.jpg",
-   "alt": "Fonte branca LEHMOX 35W ao lado de cabo USB-C enrolado de 1 metro",
-   "link": "https://s.shopee.com.br/5frQkCKbkV",
-   "ordem": 12,
-   "precoRef": 59.99,
-   "precoData": "28/12/2026",
-   "precoNota": "R$ 58,79 com cupom na conferência",
-   "loja": "SYANG Sua loja na Shopee (Patos de Minas/MG)",
-   "busca": "kit carregador turbo 35w lehmox fonte cabo usb-c tipo-c syang iphone android"
+   "specsChave": "Fonte USB-C 35W · cabo C-C de 1 metro · marca LEHMOX"
   },
   {
-   "id": "kit-2-cabos-usba-usbc",
-   "nome": "Kit 2 cabos USB-A → USB-C 2 metros reforçados",
+   "acompanha": [
+    "2 cabos USB-A → USB-C de 2 metros (sem fonte)"
+   ],
+   "alt": "Pontas USB-A e USB-C de cabo trançado preto do kit com 2 unidades",
+   "beneficio": "Dois cabos longos de 2 metros: um em casa, um no carro — carrega no sofá sem ficar preso na tomada.",
+   "busca": "kit 2 cabos usb-a tipo-c 2 metros reforçado trançado 120w 6a x-cell",
    "categorias": [
     "cabos"
    ],
-   "beneficio": "Dois cabos longos de 2 metros: um em casa, um no carro — carrega no sofá sem ficar preso na tomada.",
-   "specsChave": "Kit com 2 · 2 metros cada · USB-A → USB-C trançado",
+   "id": "kit-2-cabos-usba-usbc",
+   "imagem": "img/kit-2-cabos.jpg",
+   "link": "https://s.shopee.com.br/qmAyoGGRv",
+   "loja": "Shop Aquarela na Shopee",
+   "nome": "Kit 2 cabos USB-A → USB-C 2 metros reforçados",
+   "ordem": 13,
+   "precoData": "27/12/2026",
+   "precoNota": "R$ 39,50 com cupom na conferência",
+   "precoRef": 39.9,
    "specs": [
     [
      "Pontas",
@@ -624,27 +642,31 @@
      "x-cell; garantia de 1 mês pelo fornecedor citada no anúncio"
     ]
    ],
-   "acompanha": [
-    "2 cabos USB-A → USB-C de 2 metros (sem fonte)"
-   ],
-   "imagem": "img/kit-2-cabos.jpg",
-   "alt": "Pontas USB-A e USB-C de cabo trançado preto do kit com 2 unidades",
-   "link": "https://s.shopee.com.br/qmAyoGGRv",
-   "ordem": 13,
-   "precoRef": 39.9,
-   "precoData": "27/12/2026",
-   "precoNota": "R$ 39,50 com cupom na conferência",
-   "loja": "Shop Aquarela na Shopee",
-   "busca": "kit 2 cabos usb-a tipo-c 2 metros reforçado trançado 120w 6a x-cell"
+   "specsChave": "Kit com 2 · 2 metros cada · USB-A → USB-C trançado"
   },
   {
-   "id": "caixa-inova-ipx6-fm",
-   "nome": "Caixa de som Bluetooth Inova IPX6 com FM",
+   "acompanha": [
+    "Caixa de som Inova",
+    "Cabo USB-C",
+    "Manual",
+    "Não acompanha fonte nem cartão MicroSD"
+   ],
+   "alerta": "A ficha diverge dentro do anúncio — confere potência e autonomia antes de fechar.",
+   "alt": "Caixa de som Bluetooth Inova do anúncio, com alça para transporte",
+   "beneficio": "Caixa pra levar pro quintal e pra resenha: Bluetooth, rádio FM e pareamento TWS pra ligar duas e fazer estéreo.",
+   "busca": "caixa de som bluetooth inova ipx6 fm radio tws aux microsd portatil festa",
    "categorias": [
     "audio"
    ],
-   "beneficio": "Caixa pra levar pro quintal e pra resenha: Bluetooth, rádio FM e pareamento TWS pra ligar duas e fazer estéreo.",
-   "specsChave": "Bluetooth · FM/AUX/MicroSD · TWS pareia 2 unidades · IPX6 anunciado",
+   "id": "caixa-inova-ipx6-fm",
+   "imagem": "img/caixa-inova-ipx6.jpg",
+   "link": "https://s.shopee.com.br/AKdJ7dRhDy",
+   "loja": "Loja vendedora na Shopee — confere o nome no anúncio",
+   "nome": "Caixa de som Bluetooth Inova IPX6 com FM",
+   "ordem": 14,
+   "precoData": "29/12/2026",
+   "precoNota": "preço varia por cor na conferência",
+   "precoRef": 99.98,
    "specs": [
     [
      "Conexões",
@@ -667,30 +689,28 @@
      "12 meses pelo fornecedor, citada no anúncio"
     ]
    ],
-   "acompanha": [
-    "Caixa de som Inova",
-    "Cabo USB-C",
-    "Manual",
-    "Não acompanha fonte nem cartão MicroSD"
-   ],
-   "imagem": "img/caixa-inova-ipx6.jpg",
-   "alt": "Caixa de som Bluetooth Inova do anúncio, com alça para transporte",
-   "link": "https://s.shopee.com.br/AKdJ7dRhDy",
-   "ordem": 14,
-   "precoRef": 99.98,
-   "precoNota": "preço varia por cor na conferência",
-   "busca": "caixa de som bluetooth inova ipx6 fm radio tws aux microsd portatil festa",
-   "precoData": "29/12/2026",
-   "loja": "Loja vendedora na Shopee — confere o nome no anúncio"
+   "specsChave": "Bluetooth · FM/AUX/MicroSD · TWS pareia 2 unidades · IPX6 anunciado"
   },
   {
-   "id": "suporte-magnetico-360",
-   "nome": "Suporte magnético 360° carro/mesa",
+   "acompanha": [
+    "Suporte magnético 360°",
+    "Folha magnética"
+   ],
+   "alt": "Suporte magnético dobrável 360 graus segurando um celular",
+   "beneficio": "Base a vácuo com ímã forte e giro 360°: prende no painel ou na mesa e dobra pra guardar no bolso.",
+   "busca": "suporte magnetico celular carro mesa 360 vacuo ima magsafe gps",
    "categorias": [
     "acessorios"
    ],
-   "beneficio": "Base a vácuo com ímã forte e giro 360°: prende no painel ou na mesa e dobra pra guardar no bolso.",
-   "specsChave": "Ímã N52 · base a vácuo · dobrável · folha magnética inclusa",
+   "id": "suporte-magnetico-360",
+   "imagem": "img/suporte-magnetico-360.jpg",
+   "link": "https://s.shopee.com.br/AUwjJwR3t1",
+   "loja": "Loja vendedora na Shopee — confere o nome no anúncio",
+   "nome": "Suporte magnético 360° carro/mesa",
+   "ordem": 15,
+   "precoData": "29/12/2026",
+   "precoNota": "",
+   "precoRef": 21.0,
    "specs": [
     [
      "Fixação",
@@ -713,29 +733,29 @@
      "não declarada no anúncio"
     ]
    ],
-   "acompanha": [
-    "Suporte magnético 360°",
-    "Folha magnética"
-   ],
-   "imagem": "img/suporte-magnetico-360.jpg",
-   "alt": "Suporte magnético dobrável 360 graus segurando um celular",
-   "link": "https://s.shopee.com.br/AUwjJwR3t1",
-   "ordem": 15,
-   "precoRef": 21.0,
-   "busca": "suporte magnetico celular carro mesa 360 vacuo ima magsafe gps",
-   "precoData": "29/12/2026",
-   "precoNota": "",
-   "loja": "Loja vendedora na Shopee — confere o nome no anúncio"
+   "specsChave": "Ímã N52 · base a vácuo · dobrável · folha magnética inclusa"
   },
   {
-   "id": "luminaria-hp-mesa",
-   "nome": "Luminária Harry Potter de mesa",
+   "acompanha": [
+    "Luminária Harry Potter de mesa (confere a alimentação no anúncio)"
+   ],
+   "alerta": "Alimentação diverge no anúncio (USB × pilhas AAA) — confere antes de fechar.",
+   "alt": "Luminária de mesa em cubo de MDF com recortes Harry Potter acesa",
+   "beneficio": "Cubo de MDF com recortes do universo Harry Potter que acende em LED branco — luz de cabeceira com cara de Hogwarts.",
+   "busca": "harry potter luminaria mesa abajur mdf led hogwarts reliquias presente tematico quarto",
    "categorias": [
     "tematicos",
     "casa"
    ],
-   "beneficio": "Cubo de MDF com recortes do universo Harry Potter que acende em LED branco — luz de cabeceira com cara de Hogwarts.",
-   "specsChave": "Cubo MDF ~15cm · recortes HP/9¾/Relíquias · LED branco",
+   "id": "luminaria-hp-mesa",
+   "imagem": "img/luminaria-hp-mesa.jpg",
+   "link": "https://s.shopee.com.br/80FOLLaZxY",
+   "loja": "Loja vendedora na Shopee — confere o nome no anúncio",
+   "nome": "Luminária Harry Potter de mesa",
+   "ordem": 16,
+   "precoData": "29/12/2026",
+   "precoNota": "",
+   "precoRef": 49.41,
    "specs": [
     [
      "Formato",
@@ -758,28 +778,29 @@
      "1 mês pela loja, citada no anúncio"
     ]
    ],
-   "acompanha": [
-    "Luminária Harry Potter de mesa (confere a alimentação no anúncio)"
-   ],
-   "imagem": "img/luminaria-hp-mesa.jpg",
-   "alt": "Luminária de mesa em cubo de MDF com recortes Harry Potter acesa",
-   "link": "https://s.shopee.com.br/80FOLLaZxY",
-   "ordem": 16,
-   "precoRef": 49.41,
-   "busca": "harry potter luminaria mesa abajur mdf led hogwarts reliquias presente tematico quarto",
-   "precoData": "29/12/2026",
-   "precoNota": "",
-   "loja": "Loja vendedora na Shopee — confere o nome no anúncio"
+   "specsChave": "Cubo MDF ~15cm · recortes HP/9¾/Relíquias · LED branco"
   },
   {
-   "id": "kit-carregador-40w-lehmox",
-   "nome": "Kit carregador 40W 2 portas + cabo USB-C LEHMOX",
+   "acompanha": [
+    "Fonte 40W de 2 portas LEHMOX",
+    "Cabo USB-C"
+   ],
+   "alt": "Fonte LEHMOX 40W de duas portas ao lado de cabo USB-C",
+   "beneficio": "Fonte com duas portas (USB-A e USB-C) e cabo USB-C no kit — carrega dois aparelhos sem disputar tomada.",
+   "busca": "kit carregador 40w lehmox fonte 2 portas usb-a usb-c cabo tipo-c turbo",
    "categorias": [
     "carregadores",
     "cabos"
    ],
-   "beneficio": "Fonte com duas portas (USB-A e USB-C) e cabo USB-C no kit — carrega dois aparelhos sem disputar tomada.",
-   "specsChave": "40W · portas USB-A + USB-C · cabo USB-C no kit",
+   "id": "kit-carregador-40w-lehmox",
+   "imagem": "img/kit-carregador-40w-lehmox.jpg",
+   "link": "https://s.shopee.com.br/8AYoXeZwcb",
+   "loja": "Loja vendedora na Shopee — confere o nome no anúncio",
+   "nome": "Kit carregador 40W 2 portas + cabo USB-C LEHMOX",
+   "ordem": 17,
+   "precoData": "29/12/2026",
+   "precoNota": "",
+   "precoRef": 27.89,
    "specs": [
     [
      "Fonte",
@@ -798,28 +819,28 @@
      "3 meses, citada no anúncio"
     ]
    ],
-   "acompanha": [
-    "Fonte 40W de 2 portas LEHMOX",
-    "Cabo USB-C"
-   ],
-   "imagem": "img/kit-carregador-40w-lehmox.jpg",
-   "alt": "Fonte LEHMOX 40W de duas portas ao lado de cabo USB-C",
-   "link": "https://s.shopee.com.br/8AYoXeZwcb",
-   "ordem": 17,
-   "precoRef": 27.89,
-   "busca": "kit carregador 40w lehmox fonte 2 portas usb-a usb-c cabo tipo-c turbo",
-   "precoData": "29/12/2026",
-   "precoNota": "",
-   "loja": "Loja vendedora na Shopee — confere o nome no anúncio"
+   "specsChave": "40W · portas USB-A + USB-C · cabo USB-C no kit"
   },
   {
-   "id": "fone-kaidi-kd901",
-   "nome": "Fone esportivo Kaidi KD-901 neckband",
+   "acompanha": [
+    "Fone Kaidi KD-901 (conteúdo da caixa não listado no anúncio)"
+   ],
+   "alerta": "A descrição cita outro modelo em trecho divergente — confere o modelo no anúncio.",
+   "alt": "Fone esportivo Kaidi KD-901 neckband com fones magnéticos",
+   "beneficio": "Neckband magnético que fica no pescoço no treino e na corrida — caiu do ouvido, não caiu no chão.",
+   "busca": "fone esportivo kaidi kd-901 neckband bluetooth corrida treino magnetico microfone",
    "categorias": [
     "fones"
    ],
-   "beneficio": "Neckband magnético que fica no pescoço no treino e na corrida — caiu do ouvido, não caiu no chão.",
-   "specsChave": "Bluetooth 5.3 · ~8h anunciadas · magnético · microfone",
+   "id": "fone-kaidi-kd901",
+   "imagem": "img/fone-kaidi-kd901.jpg",
+   "link": "https://s.shopee.com.br/8KsEjxZJHe",
+   "loja": "Loja vendedora na Shopee — confere o nome no anúncio",
+   "nome": "Fone esportivo Kaidi KD-901 neckband",
+   "ordem": 18,
+   "precoData": "29/12/2026",
+   "precoNota": "R$ 51,20 com cupom na conferência",
+   "precoRef": 52.79,
    "specs": [
     [
      "Bluetooth",
@@ -846,27 +867,28 @@
      "conteúdo não listado no anúncio"
     ]
    ],
-   "acompanha": [
-    "Fone Kaidi KD-901 (conteúdo da caixa não listado no anúncio)"
-   ],
-   "imagem": "img/fone-kaidi-kd901.jpg",
-   "alt": "Fone esportivo Kaidi KD-901 neckband com fones magnéticos",
-   "link": "https://s.shopee.com.br/8KsEjxZJHe",
-   "ordem": 18,
-   "precoRef": 52.79,
-   "precoNota": "R$ 51,20 com cupom na conferência",
-   "busca": "fone esportivo kaidi kd-901 neckband bluetooth corrida treino magnetico microfone",
-   "precoData": "29/12/2026",
-   "loja": "Loja vendedora na Shopee — confere o nome no anúncio"
+   "specsChave": "Bluetooth 5.3 · ~8h anunciadas · magnético · microfone"
   },
   {
-   "id": "smartwatch-t900-ultra-49mm",
-   "nome": "Smartwatch T900 Ultra 49mm",
+   "acompanha": [
+    "Smartwatch T900 Ultra na variação escolhida (confere o conteúdo no anúncio)"
+   ],
+   "alerta": "Preço de referência é o T900 Ultra 3 Laranja NFC — confere a variação.",
+   "alt": "Smartwatch T900 Ultra 49mm com tela grande acesa",
+   "beneficio": "Tela grande de 2,01\" com frequência cardíaca, passos e notificações no pulso, sem preço de relógio de marca.",
+   "busca": "smartwatch t900 ultra 49mm relogio inteligente nfc tela grande frequencia cardiaca",
    "categorias": [
     "acessorios"
    ],
-   "beneficio": "Tela grande de 2,01\" com frequência cardíaca, passos e notificações no pulso, sem preço de relógio de marca.",
-   "specsChave": "Tela 2,01\" · FC/passos/notificações · carga sem fio",
+   "id": "smartwatch-t900-ultra-49mm",
+   "imagem": "img/smartwatch-t900-ultra.jpg",
+   "link": "https://s.shopee.com.br/5qAtlN9E7L",
+   "loja": "Loja vendedora na Shopee — confere o nome no anúncio",
+   "nome": "Smartwatch T900 Ultra 49mm",
+   "ordem": 19,
+   "precoData": "29/12/2026",
+   "precoNota": "faixa de R$ 39,90 a R$ 58,80 por variação; referência = T900 Ultra 3 Laranja NFC",
+   "precoRef": 53.9,
    "specs": [
     [
      "Tela",
@@ -893,27 +915,29 @@
      "sem IP declarado no anúncio"
     ]
    ],
-   "acompanha": [
-    "Smartwatch T900 Ultra na variação escolhida (confere o conteúdo no anúncio)"
-   ],
-   "imagem": "img/smartwatch-t900-ultra.jpg",
-   "alt": "Smartwatch T900 Ultra 49mm com tela grande acesa",
-   "link": "https://s.shopee.com.br/5qAtlN9E7L",
-   "ordem": 19,
-   "precoRef": 53.9,
-   "precoNota": "faixa de R$ 39,90 a R$ 58,80 por variação; referência = T900 Ultra 3 Laranja NFC",
-   "busca": "smartwatch t900 ultra 49mm relogio inteligente nfc tela grande frequencia cardiaca",
-   "precoData": "29/12/2026",
-   "loja": "Loja vendedora na Shopee — confere o nome no anúncio"
+   "specsChave": "Tela 2,01\" · FC/passos/notificações · carga sem fio"
   },
   {
-   "id": "kit-teclado-mouse-hmaston",
-   "nome": "Kit teclado dobrável + mouse sem fio H'Maston",
+   "acompanha": [
+    "Teclado dobrável H'Maston",
+    "Mouse sem fio (só na variação kit)"
+   ],
+   "alerta": "Kit com mouse e só o teclado são variações diferentes — confere a escolhida.",
+   "alt": "Teclado dobrável H'Maston ao lado de mouse sem fio",
+   "beneficio": "Teclado ABNT2 que dobra e conecta em até 3 dispositivos — escritório de bolso pra tablet, celular e notebook.",
+   "busca": "teclado dobravel mouse sem fio hmaston bluetooth abnt2 tablet celular notebook portatil",
    "categorias": [
     "informatica"
    ],
-   "beneficio": "Teclado ABNT2 que dobra e conecta em até 3 dispositivos — escritório de bolso pra tablet, celular e notebook.",
-   "specsChave": "ABNT2 · Bluetooth 3 dispositivos · recarregável · alcance 10m",
+   "id": "kit-teclado-mouse-hmaston",
+   "imagem": "img/kit-teclado-mouse-hmaston.jpg",
+   "link": "https://s.shopee.com.br/7KzhY83W4e",
+   "loja": "Loja vendedora na Shopee — confere o nome no anúncio",
+   "nome": "Kit teclado dobrável + mouse sem fio H'Maston",
+   "ordem": 20,
+   "precoData": "29/12/2026",
+   "precoNota": "R$ 91,20 no Pix na conferência; só teclado R$ 72,99",
+   "precoRef": 95.99,
    "specs": [
     [
      "Teclado",
@@ -936,29 +960,28 @@
      "não destacada no anúncio"
     ]
    ],
-   "acompanha": [
-    "Teclado dobrável H'Maston",
-    "Mouse sem fio (só na variação kit)"
-   ],
-   "imagem": "img/kit-teclado-mouse-hmaston.jpg",
-   "alt": "Teclado dobrável H'Maston ao lado de mouse sem fio",
-   "link": "https://s.shopee.com.br/7KzhY83W4e",
-   "ordem": 20,
-   "precoRef": 95.99,
-   "precoNota": "R$ 91,20 no Pix na conferência; só teclado R$ 72,99",
-   "busca": "teclado dobravel mouse sem fio hmaston bluetooth abnt2 tablet celular notebook portatil",
-   "precoData": "29/12/2026",
-   "loja": "Loja vendedora na Shopee — confere o nome no anúncio"
+   "specsChave": "ABNT2 · Bluetooth 3 dispositivos · recarregável · alcance 10m"
   },
   {
-   "id": "caneca-magica-dragon-ball-goku",
-   "nome": "Caneca mágica Dragon Ball Goku 325ml",
+   "acompanha": [
+    "1 caneca mágica Dragon Ball Goku 325ml"
+   ],
+   "alt": "Caneca mágica Dragon Ball com arte do Goku revelada",
+   "beneficio": "Caneca que muda com bebida quente e revela a arte do Goku — café da manhã com transformação.",
+   "busca": "caneca magica dragon ball goku 325ml ceramica anime presente tematico",
    "categorias": [
     "tematicos",
     "casa"
    ],
-   "beneficio": "Caneca que muda com bebida quente e revela a arte do Goku — café da manhã com transformação.",
-   "specsChave": "Cerâmica 325ml · mágica: revela a arte com bebida quente",
+   "id": "caneca-magica-dragon-ball-goku",
+   "imagem": "img/caneca-dragon-ball-goku.jpg",
+   "link": "https://s.shopee.com.br/7VJ7kR2sjh",
+   "loja": "Loja vendedora na Shopee — confere o nome no anúncio",
+   "nome": "Caneca mágica Dragon Ball Goku 325ml",
+   "ordem": 21,
+   "precoData": "29/12/2026",
+   "precoNota": "",
+   "precoRef": 49.99,
    "specs": [
     [
      "Capacidade",
@@ -981,28 +1004,29 @@
      "não declarado no anúncio"
     ]
    ],
-   "acompanha": [
-    "1 caneca mágica Dragon Ball Goku 325ml"
-   ],
-   "imagem": "img/caneca-dragon-ball-goku.jpg",
-   "alt": "Caneca mágica Dragon Ball com arte do Goku revelada",
-   "link": "https://s.shopee.com.br/7VJ7kR2sjh",
-   "ordem": 21,
-   "precoRef": 49.99,
-   "busca": "caneca magica dragon ball goku 325ml ceramica anime presente tematico",
-   "precoData": "29/12/2026",
-   "precoNota": "",
-   "loja": "Loja vendedora na Shopee — confere o nome no anúncio"
+   "specsChave": "Cerâmica 325ml · mágica: revela a arte com bebida quente"
   },
   {
-   "id": "copo-termico-gta-vi-473ml",
-   "nome": "Copo térmico GTA VI 473ml",
+   "acompanha": [
+    "Copo térmico GTA VI 473ml com tampa e abridor"
+   ],
+   "alerta": "Preço varia por cor — confere a variação antes de fechar.",
+   "alt": "Copo térmico de inox com gravação a laser GTA VI e tampa",
+   "beneficio": "Copo térmico de inox com gravação a laser do GTA VI, tampa e abridor — churrasco com tema de Vice City.",
+   "busca": "copo termico gta vi 473ml inox gravacao laser tampa abridor presente gamer tematico",
    "categorias": [
     "tematicos",
     "casa"
    ],
-   "beneficio": "Copo térmico de inox com gravação a laser do GTA VI, tampa e abridor — churrasco com tema de Vice City.",
-   "specsChave": "473ml · inox · tampa + abridor · gravação a laser",
+   "id": "copo-termico-gta-vi-473ml",
+   "imagem": "img/copo-termico-gta-vi.jpg",
+   "link": "https://s.shopee.com.br/7fcXwk2FOk",
+   "loja": "Loja vendedora na Shopee — confere o nome no anúncio",
+   "nome": "Copo térmico GTA VI 473ml",
+   "ordem": 22,
+   "precoData": "29/12/2026",
+   "precoNota": "preço varia por cor na conferência",
+   "precoRef": 49.95,
    "specs": [
     [
      "Capacidade",
@@ -1029,27 +1053,30 @@
      "3 meses, citada no anúncio"
     ]
    ],
-   "acompanha": [
-    "Copo térmico GTA VI 473ml com tampa e abridor"
-   ],
-   "imagem": "img/copo-termico-gta-vi.jpg",
-   "alt": "Copo térmico de inox com gravação a laser GTA VI e tampa",
-   "link": "https://s.shopee.com.br/7fcXwk2FOk",
-   "ordem": 22,
-   "precoRef": 49.95,
-   "precoNota": "preço varia por cor na conferência",
-   "busca": "copo termico gta vi 473ml inox gravacao laser tampa abridor presente gamer tematico",
-   "precoData": "29/12/2026",
-   "loja": "Loja vendedora na Shopee — confere o nome no anúncio"
+   "specsChave": "473ml · inox · tampa + abridor · gravação a laser"
   },
   {
-   "id": "fone-tws-53-cancelamento",
-   "nome": "Fone TWS Bluetooth 5.3 cancelamento de ruído",
+   "acompanha": [
+    "Par de fones TWS",
+    "Estojo de carga",
+    "Manual"
+   ],
+   "alerta": "Marca e conexão divergem dentro do anúncio — confere a ficha completa antes.",
+   "alt": "Fone TWS Bluetooth 5.3 com estojo de carga",
+   "beneficio": "TWS Bluetooth 5.3 com cancelamento de ruído anunciado pra focar no som e esquecer o barulho em volta.",
+   "busca": "fone tws bluetooth 5.3 cancelamento ruido sem fio estojo",
    "categorias": [
     "fones"
    ],
-   "beneficio": "TWS Bluetooth 5.3 com cancelamento de ruído anunciado pra focar no som e esquecer o barulho em volta.",
-   "specsChave": "Bluetooth 5.3 · cancelamento de ruído anunciado",
+   "id": "fone-tws-53-cancelamento",
+   "imagem": "img/fone-tws-53-cancelamento.jpg",
+   "link": "https://s.shopee.com.br/7pvy931c3n",
+   "loja": "Loja vendedora na Shopee — confere o nome no anúncio",
+   "nome": "Fone TWS Bluetooth 5.3 cancelamento de ruído",
+   "ordem": 23,
+   "precoData": "29/12/2026",
+   "precoNota": "R$ 109,25 no Pix na conferência",
+   "precoRef": 115.0,
    "specs": [
     [
      "Bluetooth",
@@ -1068,29 +1095,28 @@
      "3 anos alegados no anúncio"
     ]
    ],
-   "acompanha": [
-    "Par de fones TWS",
-    "Estojo de carga",
-    "Manual"
-   ],
-   "imagem": "img/fone-tws-53-cancelamento.jpg",
-   "alt": "Fone TWS Bluetooth 5.3 com estojo de carga",
-   "link": "https://s.shopee.com.br/7pvy931c3n",
-   "ordem": 23,
-   "precoRef": 115.0,
-   "precoNota": "R$ 109,25 no Pix na conferência",
-   "busca": "fone tws bluetooth 5.3 cancelamento ruido sem fio estojo",
-   "precoData": "29/12/2026",
-   "loja": "Loja vendedora na Shopee — confere o nome no anúncio"
+   "specsChave": "Bluetooth 5.3 · cancelamento de ruído anunciado"
   },
   {
-   "id": "cabo-4em1-65w",
-   "nome": "Cabo 4 em 1 65W (USB-A/C, Lightning, Micro)",
+   "acompanha": [
+    "1 cabo 4 em 1 (sem fonte)"
+   ],
+   "alerta": "É só o cabo: fonte não acompanha.",
+   "alt": "Cabo 4 em 1 com conectores USB-A, USB-C, Lightning e Micro",
+   "beneficio": "Um cabo só pra tudo: USB-A, USB-C, Lightning e Micro — acaba a gaveta de cabo pra cada aparelho.",
+   "busca": "cabo 4 em 1 65w usb-c lightning micro usb-a universal carregamento rapido",
    "categorias": [
     "cabos"
    ],
-   "beneficio": "Um cabo só pra tudo: USB-A, USB-C, Lightning e Micro — acaba a gaveta de cabo pra cada aparelho.",
-   "specsChave": "4 conectores · USB-C até 65W e Lightning 27W anunciados",
+   "id": "cabo-4em1-65w",
+   "imagem": "img/cabo-4em1-65w.jpg",
+   "link": "https://s.shopee.com.br/20y8MkhXar",
+   "loja": "Loja vendedora na Shopee — confere o nome no anúncio",
+   "nome": "Cabo 4 em 1 65W (USB-A/C, Lightning, Micro)",
+   "ordem": 24,
+   "precoData": "29/12/2026",
+   "precoNota": "",
+   "precoRef": 21.9,
    "specs": [
     [
      "Conectores",
@@ -1117,28 +1143,29 @@
      "1 mês, citada no anúncio"
     ]
    ],
-   "acompanha": [
-    "1 cabo 4 em 1 (sem fonte)"
-   ],
-   "imagem": "img/cabo-4em1-65w.jpg",
-   "alt": "Cabo 4 em 1 com conectores USB-A, USB-C, Lightning e Micro",
-   "link": "https://s.shopee.com.br/20y8MkhXar",
-   "ordem": 24,
-   "precoRef": 21.9,
-   "busca": "cabo 4 em 1 65w usb-c lightning micro usb-a universal carregamento rapido",
-   "precoData": "29/12/2026",
-   "precoNota": "",
-   "loja": "Loja vendedora na Shopee — confere o nome no anúncio"
+   "specsChave": "4 conectores · USB-C até 65W e Lightning 27W anunciados"
   },
   {
-   "id": "cabo-hp-hogwarts-iwill-60w",
-   "nome": "Cabo USB-C Hogwarts Harry Potter iWill 60W 1,2m",
+   "acompanha": [
+    "1 cabo USB-C Hogwarts iWill 1,2m (sem fonte)"
+   ],
+   "alerta": "Fonte não acompanha; carga turbo exige fonte USB-C PD.",
+   "alt": "Cabo USB-C trançado Hogwarts Harry Potter iWill enrolado",
+   "beneficio": "Cabo trançado com fibra de aramida da coleção Hogwarts iWill: 60W, 1,2m e cara de item de colecionador.",
+   "busca": "harry potter hogwarts cabo usb-c iwill 60w 1,2m trançado aramida tematico",
    "categorias": [
     "cabos",
     "tematicos"
    ],
-   "beneficio": "Cabo trançado com fibra de aramida da coleção Hogwarts iWill: 60W, 1,2m e cara de item de colecionador.",
-   "specsChave": "60W · 1,2m trançado em aramida · dados 480Mbps",
+   "id": "cabo-hp-hogwarts-iwill-60w",
+   "imagem": "img/cabo-hp-hogwarts-iwill.jpg",
+   "link": "https://s.shopee.com.br/907si93QQs",
+   "loja": "Marca iWill (Shopee) — confere o nome da loja no anúncio",
+   "nome": "Cabo USB-C Hogwarts Harry Potter iWill 60W 1,2m",
+   "ordem": 25,
+   "precoData": "29/12/2026",
+   "precoNota": "",
+   "precoRef": 29.9,
    "specs": [
     [
      "Potência",
@@ -1161,27 +1188,28 @@
      "12 meses, citada no anúncio"
     ]
    ],
-   "acompanha": [
-    "1 cabo USB-C Hogwarts iWill 1,2m (sem fonte)"
-   ],
-   "imagem": "img/cabo-hp-hogwarts-iwill.jpg",
-   "alt": "Cabo USB-C trançado Hogwarts Harry Potter iWill enrolado",
-   "link": "https://s.shopee.com.br/907si93QQs",
-   "ordem": 25,
-   "precoRef": 29.9,
-   "loja": "Marca iWill (Shopee) — confere o nome da loja no anúncio",
-   "busca": "harry potter hogwarts cabo usb-c iwill 60w 1,2m trançado aramida tematico",
-   "precoData": "29/12/2026",
-   "precoNota": ""
+   "specsChave": "60W · 1,2m trançado em aramida · dados 480Mbps"
   },
   {
-   "id": "fone-inova-fon30167",
-   "nome": "Fone Inova FON30167 TWS IPX5",
+   "acompanha": [
+    "Fone Inova FON30167 (conteúdo da caixa não listado no anúncio)"
+   ],
+   "alerta": "A autonomia diverge dentro do anúncio — confere antes de fechar.",
+   "alt": "Fone Inova FON30167 TWS com estojo de carga",
+   "beneficio": "TWS IPX5 com comando por toque e carga Tipo-C pra treino e dia a dia sem fio atrapalhando.",
+   "busca": "fone inova fon30167 tws ipx5 bluetooth 5.3 toque tipo-c treino",
    "categorias": [
     "fones"
    ],
-   "beneficio": "TWS IPX5 com comando por toque e carga Tipo-C pra treino e dia a dia sem fio atrapalhando.",
-   "specsChave": "Bluetooth 5.3 · IPX5 · toque · carga Tipo-C",
+   "id": "fone-inova-fon30167",
+   "imagem": "img/fone-inova-fon30167.jpg",
+   "link": "https://s.shopee.com.br/8KsBvEtYJr",
+   "loja": "Loja vendedora na Shopee — confere o nome no anúncio",
+   "nome": "Fone Inova FON30167 TWS IPX5",
+   "ordem": 26,
+   "precoData": "29/12/2026",
+   "precoNota": "R$ 55,99 com cupom na conferência",
+   "precoRef": 59.99,
    "specs": [
     [
      "Bluetooth",
@@ -1204,18 +1232,7 @@
      "não listados no anúncio"
     ]
    ],
-   "acompanha": [
-    "Fone Inova FON30167 (conteúdo da caixa não listado no anúncio)"
-   ],
-   "imagem": "img/fone-inova-fon30167.jpg",
-   "alt": "Fone Inova FON30167 TWS com estojo de carga",
-   "link": "https://s.shopee.com.br/8KsBvEtYJr",
-   "ordem": 26,
-   "precoRef": 59.99,
-   "precoNota": "R$ 55,99 com cupom na conferência",
-   "busca": "fone inova fon30167 tws ipx5 bluetooth 5.3 toque tipo-c treino",
-   "precoData": "29/12/2026",
-   "loja": "Loja vendedora na Shopee — confere o nome no anúncio"
+   "specsChave": "Bluetooth 5.3 · IPX5 · toque · carga Tipo-C"
   }
  ]
 }

@@ -41,6 +41,9 @@
     <h2>Cliques por produto</h2>
     <table><thead><tr><th>Produto</th><th class="n">Cliques</th></tr></thead><tbody id="por-produto"></tbody></table>
     <p class="muted" id="origens"></p>
+    <h2>Origem da visita (?origem=)</h2>
+    <table><thead><tr><th>Código</th><th class="n">Visitas</th><th class="n">Cliques</th></tr></thead><tbody id="por-campanha"></tbody></table>
+    <p class="muted">Use links como radartechloja.netlify.app/?origem=RT-C01-garrafa-hp (ou com ?produto=&lt;id&gt;&amp;origem=RT-...) no story/bio para saber de qual post veio a visita.</p>
     <h2>Últimos dias</h2>
     <table><thead><tr><th>Dia</th><th class="n">Acessos</th><th class="n">Únicos</th><th class="n">Cliques</th></tr></thead><tbody id="por-dia"></tbody></table>
     <p class="muted" id="atualizado"></p>
@@ -92,6 +95,11 @@
     var o = dados.origens || {};
     document.getElementById('origens').textContent =
       'Cliques por lugar: destaque ' + (o.hero || 0) + ' · card ' + (o.card || 0) + ' · detalhe ' + (o.modal || 0);
+    var pc = document.getElementById('por-campanha');
+    pc.innerHTML = '';
+    var camps = Object.keys(dados.campanhas || {}).sort(function (a, b) { return (dados.campanhas[b].cliques - dados.campanhas[a].cliques) || (dados.campanhas[b].visitas - dados.campanhas[a].visitas); });
+    if (!camps.length) pc.appendChild(linha(['Nenhuma visita com ?origem= ainda', 0, 0]));
+    camps.forEach(function (c) { pc.appendChild(linha([c, dados.campanhas[c].visitas || 0, dados.campanhas[c].cliques || 0])); });
     var pd = document.getElementById('por-dia');
     pd.innerHTML = '';
     (dados.dias || []).slice().reverse().forEach(function (d) {
