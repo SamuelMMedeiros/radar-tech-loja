@@ -5,19 +5,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Radar Tech — achado bom eu posto</title>
 <meta name="description" content="Vitrine de eletrônicos com curadoria: fones, áudio, bateria, carregadores, cabos e temáticos. Achado bom, preço de referência com data e detalhes no card.">
-<link rel="canonical" href="/">
+<link rel="canonical" href="https://radartechloja.netlify.app/">
 <meta name="theme-color" content="#00695C">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Radar Tech">
 <meta property="og:title" content="Radar Tech — achado bom eu posto">
 <meta property="og:description" content="Eletrônicos com curadoria: fones, áudio, bateria, carregadores e temáticos, com preço de referência datado e detalhes de cada achado.">
-<meta property="og:image" content="img/hero-desktop.jpg">
+<meta property="og:url" content="https://radartechloja.netlify.app/">
+<meta property="og:image" content="https://radartechloja.netlify.app/img/hero-desktop.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://radartechloja.netlify.app/img/hero-desktop.jpg">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.v6.css">
+<link rel="stylesheet" href="styles.v7.css">
 </head>
 <body>
 <a class="skip" href="#produtos">Pular para os produtos</a>
@@ -55,6 +57,7 @@
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
           </a>
           <a class="btn secundario" href="#produtos">Ver os achados ↓</a>
+          <button type="button" class="btn compartilhar" data-compartilhar="fone-sonorus-hp" aria-label="Compartilhar o fone Sonorus Harry Potter">↗ Compartilhar</button>
           <span class="publi"><b>#publi</b> · ganho comissão pelo link, sem custo extra pra você</span>
         </div>
       </div>
@@ -171,11 +174,13 @@
       <p class="modal-loja" id="modal-loja"></p>
       <div id="modal-preco"></div>
       <a class="btn" id="modal-link" href="#" target="_blank" rel="sponsored noopener">Ver na Shopee ↗</a>
+      <button type="button" class="btn compartilhar" id="modal-compartilhar" data-compartilhar="">↗ Compartilhar achado</button>
       <p class="comissao" style="font-size:.88rem;color:var(--rt-muted);text-align:center"><b style="color:var(--rt-ink)">#publi</b> · ganho comissão pelo link, sem custo extra pra você</p>
     </div>
   </div>
 </dialog>
-<script src="app.v7.js" defer></script>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="app.v8.js" defer></script>
 <script src="monitor.v1.js" defer></script>
 </body>
 </html>
