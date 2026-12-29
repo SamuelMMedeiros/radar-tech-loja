@@ -40,11 +40,6 @@
    "icone": "🏠",
    "id": "casa",
    "nome": "Casa"
-  },
-  {
-   "icone": "✨",
-   "id": "tematicos",
-   "nome": "Temáticos"
   }
  ],
  "produtos": [
@@ -59,8 +54,7 @@
    "beneficio": "Da loja oficial Harry Potter na Shopee, marca iWill: bolsinha inclusa e detalhe dourado pra fã nenhum botar defeito.",
    "busca": "harry potter sonorus iwill colecionador tematico bluetooth presente aniversario gamer jogo sem fio",
    "categorias": [
-    "fones",
-    "tematicos"
+    "fones"
    ],
    "destaque": true,
    "id": "fone-sonorus-hp",
@@ -233,8 +227,7 @@
    "beneficio": "Mini caixa que usa a superfície como alto-falante: apoia na mesa e o som se espalha pelo ambiente.",
    "busca": "caixa de som audio ressonancia bluetooth tws mini presente festa",
    "categorias": [
-    "audio",
-    "tematicos"
+    "audio"
    ],
    "destaque": false,
    "id": "caixa-rs02",
@@ -280,7 +273,7 @@
    "beneficio": "900ml em inox parede dupla, tampa flip antivazamento com canudo e alça — água do dia inteiro sem sair do tema.",
    "busca": "harry potter garrafa termica 900ml inox copo tumbler presente tematico",
    "categorias": [
-    "tematicos"
+    "casa"
    ],
    "id": "garrafa-hp-900ml",
    "imagem": "img/garrafa-hp.jpg",
@@ -306,7 +299,7 @@
     ],
     [
      "Variação",
-     "as estampas Harry Potter são as variantes com \"-2\" no nome (Preto-2, Rosa-2, Branco-2) — confere a miniatura antes de fechar"
+     "as estampas Harry Potter são as variantes com \"-2\" no nome (Preto-2, Rosa Pink-2, Branco-2, Rosa Claro-2) — confere a miniatura antes de fechar"
     ],
     [
      "Quantidade",
@@ -329,7 +322,7 @@
    "beneficio": "Vidro 300ml da coleção licenciada Warner Bros, com caixa presenteável — café da manhã com cara de Hogwarts.",
    "busca": "harry potter caneca vidro 300ml licenciada warner bros reliquias pomo ouro presente",
    "categorias": [
-    "tematicos"
+    "casa"
    ],
    "id": "caneca-hp-300ml",
    "imagem": "img/caneca-hp.jpg",
@@ -381,7 +374,7 @@
    "beneficio": "O bruxinho de varinha em punho parece segurar a fileira de livros sozinho — truque de base escondida que vira decoração de estante.",
    "busca": "harry potter apoio livros suporte decorativo estante aparador presente",
    "categorias": [
-    "tematicos"
+    "casa"
    ],
    "id": "apoio-livros-hp",
    "imagem": "img/apoio-livros-hp.jpg",
@@ -430,8 +423,7 @@
    "busca": "harry potter grifinoria kit carregamento turbo usb-c 33w iwill oficial cabo fonte gan",
    "categorias": [
     "carregadores",
-    "cabos",
-    "tematicos"
+    "cabos"
    ],
    "id": "kit-grifinoria-usbc-33w",
    "imagem": "img/kit-grifinoria.jpg",
@@ -472,8 +464,7 @@
    "busca": "harry potter sonserina kit carregamento turbo mfi 33w iphone lightning iwill oficial gan",
    "categorias": [
     "carregadores",
-    "cabos",
-    "tematicos"
+    "cabos"
    ],
    "id": "kit-sonserina-mfi-33w",
    "imagem": "img/kit-sonserina.jpg",
@@ -744,7 +735,6 @@
    "beneficio": "Cubo de MDF com recortes do universo Harry Potter que acende em LED branco — luz de cabeceira com cara de Hogwarts.",
    "busca": "harry potter luminaria mesa abajur mdf led hogwarts reliquias presente tematico quarto",
    "categorias": [
-    "tematicos",
     "casa"
    ],
    "id": "luminaria-hp-mesa",
@@ -970,7 +960,6 @@
    "beneficio": "Caneca que muda com bebida quente e revela a arte do Goku — café da manhã com transformação.",
    "busca": "caneca magica dragon ball goku 325ml ceramica anime presente tematico",
    "categorias": [
-    "tematicos",
     "casa"
    ],
    "id": "caneca-magica-dragon-ball-goku",
@@ -1015,7 +1004,6 @@
    "beneficio": "Copo térmico de inox com gravação a laser do GTA VI, tampa e abridor — churrasco com tema de Vice City.",
    "busca": "copo termico gta vi 473ml inox gravacao laser tampa abridor presente gamer tematico",
    "categorias": [
-    "tematicos",
     "casa"
    ],
    "id": "copo-termico-gta-vi-473ml",
@@ -1154,8 +1142,7 @@
    "beneficio": "Cabo trançado com fibra de aramida da coleção Hogwarts iWill: 60W, 1,2m e cara de item de colecionador.",
    "busca": "harry potter hogwarts cabo usb-c iwill 60w 1,2m trançado aramida tematico",
    "categorias": [
-    "cabos",
-    "tematicos"
+    "cabos"
    ],
    "id": "cabo-hp-hogwarts-iwill-60w",
    "imagem": "img/cabo-hp-hogwarts-iwill.jpg",
