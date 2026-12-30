@@ -85,7 +85,8 @@
      "não listados no anúncio"
     ]
    ],
-   "specsChave": "Bluetooth 5.3 · autonomia anunciada até 4,5h (13,5h com a case)"
+   "specsChave": "Bluetooth 5.3 · autonomia anunciada até 4,5h (13,5h com a case)",
+   "alerta": "Autonomia é a anunciada, não testada por aqui. Confere o que acompanha na variação escolhida."
   },
   {
    "acompanha": [
@@ -215,7 +216,8 @@
      "não informado no anúncio"
     ]
    ],
-   "specsChave": "PD 20W · cabo USB-C × USB-C no kit"
+   "specsChave": "PD 20W · cabo USB-C × USB-C no kit",
+   "alerta": "Cabo é USB-C nas duas pontas: teu aparelho precisa ter entrada USB-C."
   },
   {
    "acompanha": [
@@ -452,7 +454,8 @@
      "iPhone 14 ou inferior (Lightning) precisa de outro cabo — pra ele é o kit Sonserina MFi"
     ]
    ],
-   "specsChave": "33W GaN · cabo USB-C nas duas pontas · oficial iWill"
+   "specsChave": "33W GaN · cabo USB-C nas duas pontas · oficial iWill",
+   "alerta": "Cabo USB-C nas duas pontas: serve iPhone 15 em diante e Android USB-C, não iPhone com Lightning."
   },
   {
    "acompanha": [
@@ -493,7 +496,8 @@
      "iPhone 15+ e Android usam só a fonte, com outro cabo USB-C — pra eles é o kit Grifinória"
     ]
    ],
-   "specsChave": "33W GaN · cabo USB-C → Lightning MFi · oficial iWill"
+   "specsChave": "33W GaN · cabo USB-C → Lightning MFi · oficial iWill",
+   "alerta": "Cabo USB-C → Lightning MFi: é pra iPhone com Lightning, não pra iPhone 15 em diante."
   },
   {
    "acompanha": [
@@ -590,7 +594,8 @@
      "anúncio diverge (sem garantia × 90 dias) — não prometa garantia"
     ]
    ],
-   "specsChave": "Fonte USB-C 35W · cabo C-C de 1 metro · marca LEHMOX"
+   "specsChave": "Fonte USB-C 35W · cabo C-C de 1 metro · marca LEHMOX",
+   "alerta": "Fonte e cabo USB-C: confere se teu aparelho carrega por USB-C antes de pedir."
   },
   {
    "acompanha": [
@@ -633,7 +638,8 @@
      "x-cell; garantia de 1 mês pelo fornecedor citada no anúncio"
     ]
    ],
-   "specsChave": "Kit com 2 · 2 metros cada · USB-A → USB-C trançado"
+   "specsChave": "Kit com 2 · 2 metros cada · USB-A → USB-C trançado",
+   "alerta": "Vêm só os 2 cabos, sem fonte. Ponta do celular é USB-C."
   },
   {
    "acompanha": [
@@ -724,7 +730,8 @@
      "não declarada no anúncio"
     ]
    ],
-   "specsChave": "Ímã N52 · base a vácuo · dobrável · folha magnética inclusa"
+   "specsChave": "Ímã N52 · base a vácuo · dobrável · folha magnética inclusa",
+   "alerta": "Precisa da folha magnética no aparelho/capinha pra grudar; confere a superfície onde vai fixar."
   },
   {
    "acompanha": [
@@ -809,7 +816,8 @@
      "3 meses, citada no anúncio"
     ]
    ],
-   "specsChave": "40W · portas USB-A + USB-C · cabo USB-C no kit"
+   "specsChave": "40W · portas USB-A + USB-C · cabo USB-C no kit",
+   "alerta": "40W é a potência total anunciada das 2 portas; com dois aparelhos ao mesmo tempo, divide."
   },
   {
    "acompanha": [
@@ -993,7 +1001,8 @@
      "não declarado no anúncio"
     ]
    ],
-   "specsChave": "Cerâmica 325ml · mágica: revela a arte com bebida quente"
+   "specsChave": "Cerâmica 325ml · mágica: revela a arte com bebida quente",
+   "alerta": "A arte aparece com bebida quente e some ao esfriar; confere a estampa na variação."
   },
   {
    "acompanha": [
