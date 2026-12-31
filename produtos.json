@@ -1099,9 +1099,9 @@
     "1 cabo 4 em 1 (sem fonte)"
    ],
    "alerta": "É só o cabo: fonte não acompanha.",
-   "alt": "Cabo 4 em 1 com conectores USB-A, USB-C, Lightning e Micro",
-   "beneficio": "Um cabo só pra tudo: USB-A, USB-C, Lightning e Micro — acaba a gaveta de cabo pra cada aparelho.",
-   "busca": "cabo 4 em 1 65w usb-c lightning micro usb-a universal carregamento rapido",
+   "alt": "Cabo 4 em 1 do anúncio, com combinações USB-C e Lightning declaradas",
+   "beneficio": "Um cabo só pra alternar entre Android e iPhone: combinações USB-C/C, C/Lightning, A/C e A/Lightning declaradas no anúncio.",
+   "busca": "cabo 4 em 1 65w usb-c lightning usb-a universal carregamento rapido",
    "categorias": [
     "cabos"
    ],
@@ -1109,7 +1109,7 @@
    "imagem": "img/cabo-4em1-65w.jpg",
    "link": "https://s.shopee.com.br/20y8MkhXar",
    "loja": "Loja vendedora na Shopee — confere o nome no anúncio",
-   "nome": "Cabo 4 em 1 65W (USB-A/C, Lightning, Micro)",
+   "nome": "Cabo 4 em 1 65W (USB-C e Lightning)",
    "ordem": 24,
    "precoData": "29/12/2026",
    "precoNota": "",
@@ -1117,7 +1117,7 @@
    "specs": [
     [
      "Conectores",
-     "USB-A, USB-C, Lightning e Micro USB"
+     "combinações declaradas: USB-C/C, C/Lightning, A/C e A/Lightning — confere as pontas no anúncio"
     ],
     [
      "Potência",
