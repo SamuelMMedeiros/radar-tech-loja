@@ -48,3 +48,21 @@
   from = "/apple-touch-icon.png"
   to = "/.netlify/functions/icon"
   status = 200
+
+# Segurança (OWASP A02, 01/01/2027): headers em tudo. script-src mantém
+# 'unsafe-inline' só pelo script inline do painel.html — extrair p/ arquivo
+# versionado e remover numa próxima rodada.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    X-Frame-Options = "DENY"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=(), payment=()"
+    Content-Security-Policy = "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'"
+
+[[redirects]]
+  from = "/*.md"
+  to = "/404.html"
+  status = 404
+  force = true
