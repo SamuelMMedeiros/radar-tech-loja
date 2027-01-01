@@ -49,9 +49,8 @@
   to = "/.netlify/functions/icon"
   status = 200
 
-# Segurança (OWASP A02, 01/01/2027): headers em tudo. script-src mantém
-# 'unsafe-inline' só pelo script inline do painel.html — extrair p/ arquivo
-# versionado e remover numa próxima rodada.
+# Segurança (Conselho 3 IAs, 01/01/2027): script inline do painel extraído
+# p/ painel.v1.js; CSP de script sem 'unsafe-inline' nem eval.
 [[headers]]
   for = "/*"
   [headers.values]
@@ -59,7 +58,7 @@
     Referrer-Policy = "strict-origin-when-cross-origin"
     X-Frame-Options = "DENY"
     Permissions-Policy = "camera=(), microphone=(), geolocation=(), payment=()"
-    Content-Security-Policy = "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'"
+    Content-Security-Policy = "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'"
 
 [[redirects]]
   from = "/README.md"
